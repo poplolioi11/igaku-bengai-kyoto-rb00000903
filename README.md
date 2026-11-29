@@ -34,6 +34,8 @@
 
 資料整理者為曲宸宇（Chu, Chen-Yu）。引用請註明 **v0.1.0**、館藏 ID **RB00000903** 及相關圖幅或欄位。 [ORCID](https://orcid.org/0009-0003-9738-6914) · [CITATION.cff](CITATION.cff)
 
+**封存與引用**　[版本 DOI 10.5281/zenodo.24652829](https://doi.org/10.5281/zenodo.24652829) · [全版本 DOI 10.5281/zenodo.24652828](https://doi.org/10.5281/zenodo.24652828) · [GitHub v0.1.0 下載](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/tag/v0.1.0)。封存包內的 `SHA256SUMS` 對應固定版本。
+
 可在 [Issues](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/issues) 提供原圖圖幅、左右頁、欄號、現讀及建議讀法。版本將累積更新，已發行的檔案可按版本查回。
 
 ## English

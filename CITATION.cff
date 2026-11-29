@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "Cite the exact release and identify the relevant source canvas or column.",
   "type": "dataset",
-  "title": "醫學辨害（1681）階段轉錄與訓點資料 / Igaku bengai (1681): Staged Transcription and Kunten Dataset",
+  "title": "醫學辨害(1681)階段轉錄與訓點資料 / Igaku bengai (1681): Staged Transcription and Kunten Dataset",
   "authors": [
     {
       "family-names": "Chu",
@@ -36,5 +36,6 @@
     "Kunten",
     "Text Encoding Initiative",
     "Digital humanities"
-  ]
+  ],
+  "doi": "10.5281/zenodo.24652829"
 }
