@@ -1,0 +1,40 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the exact release and identify the relevant source canvas or column.",
+  "type": "dataset",
+  "title": "醫學辨害（1681）階段轉錄與訓點資料 / Igaku bengai (1681): Staged Transcription and Kunten Dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-11-29",
+  "repository-code": "https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903",
+  "url": "https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學辨害",
+    "醫學辯害",
+    "医学弁害",
+    "Igaku bengai",
+    "RB00000903",
+    "宇治田友春",
+    "富士川文庫",
+    "日本醫學史",
+    "江戶醫學",
+    "醫論",
+    "漢文訓讀",
+    "訓點",
+    "返點",
+    "片假名",
+    "History of Japanese medicine",
+    "Edo period",
+    "Kanbun",
+    "Kunten",
+    "Text Encoding Initiative",
+    "Digital humanities"
+  ]
+}
