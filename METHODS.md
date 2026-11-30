@@ -1,0 +1,19 @@
+## 中文
+
+依京都大學的 IIIF 影像次序固定底本、第 1–548 幅及幅號。AI 輔助初錄後，按影像逐欄檢視正文、訓點和副文本。正文依各幅右半先、左半後，各半自右向左排列。序目與正文的實際逐幅覆核狀態見覆蓋表。使用者抽核 第 214 幅左半第 7 欄，共一欄。此版的覆核與品質聲明以這些程序和實際範圍為據。 [館方影像索引](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
+
+假名以字位為錨點，保存相對漢字的左、右與高度位置。同字雙側皆有假名時，各自保留。TEI 以 `ruby`／`rb`／`rt` 表示假名附訓，以 `metamark` 標示返點和可定位的跨字縱點。JSON 保留碼點索引、序號、符號類別與已記錄的原圖框。小注、頁眉墨筆、版心和印記按既有幅欄記錄另列。有來源框的 TEI 註記可循 `facs` 連回對應影像區域。 [慶應 EAJ 指南](https://teikem.kemco.keio.ac.jp/eajguidelines/textbody) · [TEI P5 Ruby](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-rt.html) · [TEI P5 Metamark](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-metamark.html) · [Unicode Kanbun 字表](https://www.unicode.org/charts/PDF/U3190.pdf)
+
+原圖符號的形狀、意義與定位分開記錄。功能未定的字形按可辨範圍保留，針對疑似句讀的 17 處原圖記號補錄形狀與位置。部分小圓點落在「肢體」「惡心」等詞內。這批記號功能暫列未定，見 `data/igaku-bengai-v0.2.0-source-marks.tsv`。正文讀本的編輯分段與標點另外標識，判定依據及所涉字位列於 `data/igaku-bengai-v0.2.0-reading-ranges.tsv`。日文附訓依原記錄保存，讀本依原書欄序編排。
+
+本版收錄的原圖位置、正文及字位註記經跨格式核對，結果為 已檢核圖幅、正文與字位的對應。讀本的 149,462 個原始字元皆可由索引逐欄還原。TEI P5 4.12.0 格式驗收為 通過。資料內記錄未辨字位及覆核範圍。人類全文校勘、專家審定、同儕審查及準確率量測均尚未進行。館方影像、轉錄文字、欄位及字位索引可供成果查證；如要從影像重製全流程，須另行建立辨識與覆核步驟。
+
+## English
+
+The source copy and canvas order were fixed using Kyoto University’s IIIF images. AI-assisted initial transcription was followed by column-by-column comparison with the source images of canvases 1–548. Main text follows the printed order, first the right half of each canvas, then the left, reading the columns of each half from right to left. The coverage table records the status of the preface, contents and other layers by canvas. The scope of human spot-checking was one column, canvas 214, left half, column 7. [IIIF source](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
+
+Kana are attached to base-character positions with side and vertical placement. Where one base character bears kana on both sides, both are preserved. TEI uses `ruby`, `rb` and `rt` for kana glosses and `metamark` for return signs and spans. JSON records code-point offsets, ordinals, sign types and source boxes where available. Small-print parallel notes, handwritten marginalia, running titles and stamps are identified separately. Image zones are linked through `facs` where coordinates are available. [EAJ guidelines](https://teikem.kemco.keio.ac.jp/eajguidelines/textbody) · [TEI P5 Ruby](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-rt.html) · [TEI P5 Metamark](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-metamark.html) · [Unicode Kanbun chart](https://www.unicode.org/charts/PDF/U3190.pdf)
+
+Source signs record observed form, interpretation and position separately. Signs whose function is uncertain retain their observed form and location. Shape and position were documented for 17 source traces considered as possible punctuation. Some dots occur within words. Their function remains uncertain. See `data/igaku-bengai-v0.2.0-source-marks.tsv`. Editorial breaks and punctuation in the reading file are identified separately, with their evidence and character positions in `data/igaku-bengai-v0.2.0-reading-ranges.tsv`. The reading file follows the source’s column order.
+
+Cross-format validation of the source positions, base text and character-level annotations yielded matching canvas IDs, source text and annotation anchors. All 149,462 retained source characters were recovered from the reading text with the offset table. TEI P5 4.12.0 schema validation yielded a pass. The files disclose unresolved positions and the extent of review. Full human collation, expert adjudication, peer review and accuracy measurement are still pending. The source links, transcription and position indexes support verification; full reproduction from images requires an independently established recognition and review process.

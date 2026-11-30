@@ -10,8 +10,8 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "version": "0.1.0",
-  "date-released": "2026-11-29",
+  "version": "0.2.0",
+  "date-released": "2026-11-30",
   "repository-code": "https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903",
   "url": "https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903",
   "license": "CC-BY-4.0",
@@ -37,5 +37,5 @@
     "Text Encoding Initiative",
     "Digital humanities"
   ],
-  "doi": "10.5281/zenodo.24652829"
+  "doi": "10.5281/zenodo.24687165"
 }

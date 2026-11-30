@@ -1,5 +1,9 @@
 # 版本紀錄
 
+## v0.2.0
+
+發布前九冊（序目、卷一至卷八），擴至第 548 幅。補齊序目逐幅覆核及訓點分層紀錄。增列 [標點閱讀版](data/igaku-bengai-v0.2.0-reading.txt)、[字位索引](data/igaku-bengai-v0.2.0-reading-ranges.tsv)及 [原圖記號核對表](data/igaku-bengai-v0.2.0-source-marks.tsv)。
+
 ## v0.1.0
 
 首次階段發布。包含底本第 1–293 幅，由序目至卷四中途，附 UTF-8 TXT、JSON、TEI XML 和逐幅覆蓋表。後續版本將按實體冊次累積擴充及訂正。
