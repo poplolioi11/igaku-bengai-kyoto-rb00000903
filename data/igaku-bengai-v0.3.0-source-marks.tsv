@@ -1,0 +1,1049 @@
+canvas_index	unit	char_position_1based	character	position	appearance	punctuation_status	note	existing_mark_id	source_region_px	source_image_url
+4	p0004-L05	13	矣	右下	細弧痕	未定	弧線從「矣」末筆右端延下，與該筆似相連。可見其形，尚無法判定是否獨立於字筆。			https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00004_0.ptif/full/2000,/0/default.jpg
+6	p0006-L01	14	註	右下	丨	未定		p0006-L01-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00006_0.ptif/full/2000,/0/default.jpg
+6	p0006-L02	14	五	右下	丨	未定		p0006-L02-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00006_0.ptif/full/2000,/0/default.jpg
+6	p0006-L03	14	藥	右下	丨	未定		p0006-L03-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00006_0.ptif/full/2000,/0/default.jpg
+9	p0009-L05	14	萬	右下	丨	未定		p0009-L05-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00009_0.ptif/full/2000,/0/default.jpg
+9	p0009-L06	14	一	右下	丨	未定		p0009-L06-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00009_0.ptif/full/2000,/0/default.jpg
+10	p0010-L05	1	日	右下	□	未定		p0010-L05-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00010_0.ptif/full/2000,/0/default.jpg
+10	p0010-R02	14	弟	右下	丨	未定		p0010-R02-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00010_0.ptif/full/2000,/0/default.jpg
+11	p0011-R06	14	之	左下	丨	未定		p0011-R06-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00011_0.ptif/full/2000,/0/default.jpg
+13	p0013-R06	14	一	左下	丨	未定		p0013-R06-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00013_0.ptif/full/2000,/0/default.jpg
+14	p0014-L03	14	予	右下	二	未定		p0014-L03-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00014_0.ptif/full/2000,/0/default.jpg
+14	p0014-R03	14	醫	左下	丨	未定		p0014-R03-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00014_0.ptif/full/2000,/0/default.jpg
+16	p0016-L07	15	診	右下	丨	未定		p0016-L07-c0015-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00016_0.ptif/full/2000,/0/default.jpg
+16	p0016-L08	15	腑	左下	丨	未定		p0016-L08-c0015-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00016_0.ptif/full/2000,/0/default.jpg
+17	p0017-L01	11	詳	右旁	□	未定		p0017-L01-c0011-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00017_0.ptif/full/2000,/0/default.jpg
+18	p0018-L07	4	慎	右旁	△	未定		p0018-L07-c0004-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00018_0.ptif/full/2000,/0/default.jpg
+19	p0019-L03	15	吁	右旁	丶	未定		p0019-L03-c0015-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00019_0.ptif/full/2000,/0/default.jpg
+19	p0019-R03	5	曉	右旁	丶	未定		p0019-R03-c0005-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00019_0.ptif/full/2000,/0/default.jpg
+35	p0035-L06	14	十	右下	丨	未定		p0035-L06-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00035_0.ptif/full/2000,/0/default.jpg
+40	p0040-L02	14	一	右下	丨	未定		p0040-L02-c0014-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00040_0.ptif/full/2000,/0/default.jpg
+45	p0045-L02	14	名	左下	丨	未定		p0045-L02-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00045_0.ptif/full/2000,/0/default.jpg
+49	p0049-R02	14	之	左下	丨	未定		p0049-R02-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00049_0.ptif/full/2000,/0/default.jpg
+53	p0053-R04	14	之	左下	丨	未定		p0053-R04-c0014-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F01%2FRB00000903_00053_0.ptif/full/2000,/0/default.jpg
+76	p0076-L07	8	世	右下	二	未定		p0076-L07-c0008-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00076_0.ptif/full/2000,/0/default.jpg
+93	p0093-R04	5	藏	右下	丨	未定		p0093-R04-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00093_0.ptif/full/2000,/0/default.jpg
+93	p0093-R04	9	脉	右下	丨	未定		p0093-R04-c0009-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00093_0.ptif/full/2000,/0/default.jpg
+93	p0093-R04	13	經	右下	丨	未定		p0093-R04-c0013-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00093_0.ptif/full/2000,/0/default.jpg
+93	p0093-R04	15	流	右下	丨	未定		p0093-R04-c0015-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00093_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	1	六	右下	丨	未定		p0113-R04-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	3	一	右下	丨	未定		p0113-R04-c0003-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	5	十	右下	丨	未定		p0113-R04-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	7	十	右下	丨	未定		p0113-R04-c0007-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	10	十	右下	丨	未定		p0113-R04-c0010-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	13	十	右下	丨	未定		p0113-R04-c0013-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+113	p0113-R04	16	十	右下	丨	未定		p0113-R04-c0016-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F02%2FRB00000903_00113_0.ptif/full/2000,/0/default.jpg
+130	p0130-R04	8	出	右下	丨	未定		p0130-R04-c0008-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F03%2FRB00000903_00130_0.ptif/full/2000,/0/default.jpg
+208	p0208-L01	18	而	左下	□	未定		p0208-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00208_0.ptif/full/2000,/0/default.jpg
+208	p0208-R07	5	物	右下	□	未定		p0208-R07-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00208_0.ptif/full/2000,/0/default.jpg
+209	p0209-L09	6	不	左下	□	未定		p0209-L09-c0006-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00209_0.ptif/full/2000,/0/default.jpg
+209	p0209-R07	4	各	右下	□	未定		p0209-R07-c0004-right-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00209_0.ptif/full/2000,/0/default.jpg
+209	p0209-R07	9	各	右下	□	未定		p0209-R07-c0009-right-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00209_0.ptif/full/2000,/0/default.jpg
+211	p0211-R01	15	是	右上	□	未定		p0211-R01-c0015-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00211_0.ptif/full/2000,/0/default.jpg
+211	p0211-R07	17	之	左下	□	未定		p0211-R07-c0017-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00211_0.ptif/full/2000,/0/default.jpg
+212	p0212-R07	3	如	左下	□	未定		p0212-R07-c0003-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00212_0.ptif/full/2000,/0/default.jpg
+213	p0213-R05	18	莫	左下	□	未定		p0213-R05-c0018-left-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00213_0.ptif/full/2000,/0/default.jpg
+214	p0214-R08	7	性	左下	□	未定		p0214-R08-c0007-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00214_0.ptif/full/2000,/0/default.jpg
+217	p0217-L04	7	知	左下	□	未定		p0217-L04-c0007-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00217_0.ptif/full/2000,/0/default.jpg
+218	p0218-L01	15	太	右旁	□	未定		p0218-L01-c0015-right-beside-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00218_0.ptif/full/2000,/0/default.jpg
+218	p0218-L02	18	倍	左下	□	未定		p0218-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00218_0.ptif/full/2000,/0/default.jpg
+219	p0219-L01	15	以	左下	□	未定		p0219-L01-c0015-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00219_0.ptif/full/2000,/0/default.jpg
+220	p0220-L07	18	一	左下	□	未定		p0220-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00220_0.ptif/full/2000,/0/default.jpg
+220	p0220-R09	5	靑	右下	□	未定		p0220-R09-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00220_0.ptif/full/2000,/0/default.jpg
+221	p0221-L03	11	賦	左下	□	未定		p0221-L03-c0011-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00221_0.ptif/full/2000,/0/default.jpg
+221	p0221-R02	17	未	右旁	□	未定		p0221-R02-c0017-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00221_0.ptif/full/2000,/0/default.jpg
+224	p0224-R08	18	義	左下	□	未定		p0224-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00224_0.ptif/full/2000,/0/default.jpg
+225	p0225-R09	17	未	左旁	□	未定		p0225-R09-c0017-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00225_0.ptif/full/2000,/0/default.jpg
+226	p0226-R04	14	爲	右旁	□	未定		p0226-R04-c0014-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00226_0.ptif/full/2000,/0/default.jpg
+227	p0227-L06	18	腎	右下	□	未定		p0227-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00227_0.ptif/full/2000,/0/default.jpg
+228	p0228-L01	1	五	左旁	□	未定		p0228-L01-c0001-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00228_0.ptif/full/2000,/0/default.jpg
+229	p0229-R04	18	虛	右下	□	未定		p0229-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00229_0.ptif/full/2000,/0/default.jpg
+230	p0230-L01	12	若	右旁	□	未定		p0230-L01-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00230_0.ptif/full/2000,/0/default.jpg
+230	p0230-R03	17	燐	右旁	□	未定		p0230-R03-c0017-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00230_0.ptif/full/2000,/0/default.jpg
+231	p0231-L05	9	再	右旁	□	未定		p0231-L05-c0009-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00231_0.ptif/full/2000,/0/default.jpg
+232	p0232-R01	18	且	右旁	□	未定		p0232-R01-c0018-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00232_0.ptif/full/2000,/0/default.jpg
+233	p0233-L07	7	合	左旁	□	未定		p0233-L07-c0007-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00233_0.ptif/full/2000,/0/default.jpg
+234	p0234-L06	15	歟	左旁	□	未定		p0234-L06-c0015-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F04%2FRB00000903_00234_0.ptif/full/2000,/0/default.jpg
+305	p0305-L05	18	聞	右下	丨	未定		p0305-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00305_0.ptif/full/2000,/0/default.jpg
+305	p0305-L08	18	死	右下	丨	未定		p0305-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00305_0.ptif/full/2000,/0/default.jpg
+306	p0306-L04	18	丁	右下	丨	未定		p0306-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00306_0.ptif/full/2000,/0/default.jpg
+306	p0306-R03	18	陽	右下	丨	未定		p0306-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00306_0.ptif/full/2000,/0/default.jpg
+306	p0306-R04	18	至	右下	丨	未定		p0306-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00306_0.ptif/full/2000,/0/default.jpg
+306	p0306-R09	18	保	右下	丨	未定		p0306-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00306_0.ptif/full/2000,/0/default.jpg
+307	p0307-R07	18	好	右下	丨	未定		p0307-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00307_0.ptif/full/2000,/0/default.jpg
+308	p0308-L06	18	之	左下	丨	未定		p0308-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00308_0.ptif/full/2000,/0/default.jpg
+308	p0308-L07	18	後	左下	丨	未定		p0308-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00308_0.ptif/full/2000,/0/default.jpg
+308	p0308-L08	18	後	左下	丨	未定		p0308-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00308_0.ptif/full/2000,/0/default.jpg
+309	p0309-L02	18	一	左下	丨	未定		p0309-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00309_0.ptif/full/2000,/0/default.jpg
+309	p0309-L08	18	中	左下	丨	未定		p0309-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00309_0.ptif/full/2000,/0/default.jpg
+309	p0309-R04	18	之	左下	丨	未定		p0309-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00309_0.ptif/full/2000,/0/default.jpg
+309	p0309-R08	18	於	左下	丨	未定		p0309-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00309_0.ptif/full/2000,/0/default.jpg
+309	p0309-R09	18	上	左下	丨	未定		p0309-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00309_0.ptif/full/2000,/0/default.jpg
+310	p0310-L01	18	陽	右下	丨	未定		p0310-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-L03	18	後	右下	丨	未定		p0310-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-L06	18	寸	右下	丨	未定		p0310-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-L07	18	外	右下	丨	未定		p0310-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-L09	18	胷	右下	丨	未定		p0310-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-R08	18	心	右下	丨	未定		p0310-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+310	p0310-R09	18	膻	右下	丨	未定		p0310-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00310_0.ptif/full/2000,/0/default.jpg
+311	p0311-L07	18	考	右下	丨	未定		p0311-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00311_0.ptif/full/2000,/0/default.jpg
+311	p0311-L08	18	三	右下	丨	未定		p0311-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00311_0.ptif/full/2000,/0/default.jpg
+311	p0311-R03	18	法	右下	丨	未定		p0311-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00311_0.ptif/full/2000,/0/default.jpg
+311	p0311-R05	18	腹	右下	丨	未定		p0311-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00311_0.ptif/full/2000,/0/default.jpg
+311	p0311-R06	18	兼	右下	丨	未定		p0311-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00311_0.ptif/full/2000,/0/default.jpg
+312	p0312-L03	18	五	左下	丨	未定		p0312-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00312_0.ptif/full/2000,/0/default.jpg
+312	p0312-L07	18	經	左下	丨	未定		p0312-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00312_0.ptif/full/2000,/0/default.jpg
+312	p0312-R06	18	陰	左下	丨	未定		p0312-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00312_0.ptif/full/2000,/0/default.jpg
+312	p0312-R07	18	代	左下	丨	未定		p0312-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00312_0.ptif/full/2000,/0/default.jpg
+313	p0313-R02	18	太	右下	丨	未定		p0313-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00313_0.ptif/full/2000,/0/default.jpg
+313	p0313-R03	18	寸	右下	丨	未定		p0313-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00313_0.ptif/full/2000,/0/default.jpg
+314	p0314-L02	18	小	左下	丨	未定		p0314-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-L05	18	兩	左下	丨	未定		p0314-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-L08	18	有	左下	丨	未定		p0314-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-R01	18	配	左下	丨	未定		p0314-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-R03	18	王	左下	丨	未定		p0314-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-R05	18	小	左下	丨	未定		p0314-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-R08	18	小	左下	丨	未定		p0314-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+314	p0314-R09	18	腸	左下	丨	未定		p0314-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00314_0.ptif/full/2000,/0/default.jpg
+315	p0315-L07	4	詳	右下	□	未定		p0315-L07-c0004-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00315_0.ptif/full/2000,/0/default.jpg
+315	p0315-R05	18	此	右下	丨	未定		p0315-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00315_0.ptif/full/2000,/0/default.jpg
+315	p0315-R08	6	部	左下	丨	未定		p0315-R08-c0006-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00315_0.ptif/full/2000,/0/default.jpg
+316	p0316-R06	13	明	右下	㆐	未定		p0316-R06-c0013-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00316_0.ptif/full/2000,/0/default.jpg
+316	p0316-R09	7	三	右下	丨	未定		p0316-R09-c0007-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00316_0.ptif/full/2000,/0/default.jpg
+317	p0317-L05	18	所	右下	丨	未定		p0317-L05-c0018-right-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00317_0.ptif/full/2000,/0/default.jpg
+317	p0317-R02	12	寸	右下	丨	未定		p0317-R02-c0012-right-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00317_0.ptif/full/2000,/0/default.jpg
+317	p0317-R08	14	在	右下	丨	未定		p0317-R08-c0014-right-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00317_0.ptif/full/2000,/0/default.jpg
+318	p0318-L01	18	下	右下	丨	未定		p0318-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00318_0.ptif/full/2000,/0/default.jpg
+318	p0318-L03	18	陰	右下	丨	未定		p0318-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00318_0.ptif/full/2000,/0/default.jpg
+318	p0318-L04	18	中	右下	丨	未定		p0318-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00318_0.ptif/full/2000,/0/default.jpg
+318	p0318-L06	18	順	右下	丨	未定		p0318-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00318_0.ptif/full/2000,/0/default.jpg
+318	p0318-L09	18	後	右下	丨	未定		p0318-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00318_0.ptif/full/2000,/0/default.jpg
+319	p0319-R08	18	左	右下	丨	未定		p0319-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00319_0.ptif/full/2000,/0/default.jpg
+319	p0319-R09	18	心	右下	丨	未定		p0319-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00319_0.ptif/full/2000,/0/default.jpg
+320	p0320-L01	18	素	右下	丨	未定		p0320-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-L02	18	四	左下	丨	未定		p0320-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-L03	18	腹	右下	丨	未定		p0320-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-L05	18	左	右下	丨	未定		p0320-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-L06	18	義	右下	丨	未定		p0320-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-R06	18	其	左下	丨	未定		p0320-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+320	p0320-R08	18	之	左下	丨	未定		p0320-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00320_0.ptif/full/2000,/0/default.jpg
+321	p0321-R09	18	何	右下	丨	未定		p0321-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00321_0.ptif/full/2000,/0/default.jpg
+322	p0322-L05	18	人	右下	丨	未定		p0322-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00322_0.ptif/full/2000,/0/default.jpg
+322	p0322-R02	18	候	左下	丨	未定		p0322-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00322_0.ptif/full/2000,/0/default.jpg
+322	p0322-R06	18	少	右下	丨	未定		p0322-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00322_0.ptif/full/2000,/0/default.jpg
+322	p0322-R09	18	一	右下	丨	未定		p0322-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00322_0.ptif/full/2000,/0/default.jpg
+323	p0323-R09	18	何	左下	丨	未定		p0323-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00323_0.ptif/full/2000,/0/default.jpg
+324	p0324-L02	16	此	左下	丨	未定		p0324-L02-c0016-left-lower-unclassified-2		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+324	p0324-L02	18	固	左下	丨	未定		p0324-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+324	p0324-L08	18	之	左下	丨	未定		p0324-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+324	p0324-L09	18	餘	右旁	□	未定		p0324-L09-c0018-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+324	p0324-R08	18	氣	右下	丨	未定		p0324-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+324	p0324-R09	18	古	左下	丨	未定		p0324-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00324_0.ptif/full/2000,/0/default.jpg
+325	p0325-L09	10	無	右下	□	未定		p0325-L09-c0010-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00325_0.ptif/full/2000,/0/default.jpg
+325	p0325-R07	3	措	右下	□	未定		p0325-R07-c0003-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00325_0.ptif/full/2000,/0/default.jpg
+327	p0327-L02	18	圓	右下	丨	未定		p0327-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00327_0.ptif/full/2000,/0/default.jpg
+327	p0327-R06	18	男	右下	丨	未定		p0327-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00327_0.ptif/full/2000,/0/default.jpg
+327	p0327-R08	18	不	右下	丨	未定		p0327-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00327_0.ptif/full/2000,/0/default.jpg
+327	p0327-R09	18	胃	左下	丨	未定		p0327-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00327_0.ptif/full/2000,/0/default.jpg
+328	p0328-L09	1	沈	左下	●	未定		p0328-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00328_0.ptif/full/2000,/0/default.jpg
+328	p0328-R09	1	於	右下	丶	未定		p0328-R09-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00328_0.ptif/full/2000,/0/default.jpg
+329	p0329-L09	1	豈	左下	●	未定		p0329-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00329_0.ptif/full/2000,/0/default.jpg
+329	p0329-R01	17	脉	右下	╱	未定		p0329-R01-c0017-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00329_0.ptif/full/2000,/0/default.jpg
+330	p0330-L09	1	病	左下	●	未定		p0330-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00330_0.ptif/full/2000,/0/default.jpg
+330	p0330-R01	1	而	右下	小黑點	未定	位於外側首欄首字右下，下一字為「爲」。	p0330-R01-c0001-right-lower-unclassified-1	1564,0,1822,436	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00330_0.ptif/full/2000,/0/default.jpg
+330	p0330-R02	18	本	右下	丨	未定		p0330-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00330_0.ptif/full/2000,/0/default.jpg
+331	p0331-L09	1	肢	左下	小黑點	未定	位於外側首字左下，正值「肢體」兩字之間。	p0331-L09-c0001-left-lower-unclassified-1	169,0,427,441	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00331_0.ptif/full/2000,/0/default.jpg
+331	p0331-R01	1	者	右下	小黑點	未定	位於外側首欄首字右下，下一字為「謂」。	p0331-R01-c0001-right-lower-unclassified-1	1562,0,1818,439	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00331_0.ptif/full/2000,/0/default.jpg
+332	p0332-L09	1	也	左下	小黑點	未定	位於外側首字左下，正值「也／予」交界。附近多幅相同版位也有點狀痕。	p0332-L09-c0001-left-lower-unclassified-1	174,0,432,444	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00332_0.ptif/full/2000,/0/default.jpg
+333	p0333-L09	1	惡	左下	小黑點	未定	位於外側首字左下，正值「惡心」兩字之間。	p0333-L09-c0001-left-lower-unclassified-1	180,0,438,446	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00333_0.ptif/full/2000,/0/default.jpg
+333	p0333-R03	18	瓜	右下	丨	未定		p0333-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00333_0.ptif/full/2000,/0/default.jpg
+334	p0334-L09	1	之	左下	小黑點	未定	位於外側首字左下，正值「之後」兩字之間。	p0334-L09-c0001-left-lower-unclassified-1	180,0,438,433	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00334_0.ptif/full/2000,/0/default.jpg
+334	p0334-R06	18	其	右下	丨	未定		p0334-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00334_0.ptif/full/2000,/0/default.jpg
+335	p0335-L09	1	里	左下	●	未定		p0335-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00335_0.ptif/full/2000,/0/default.jpg
+335	p0335-R02	18	旣	右下	丨	未定		p0335-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00335_0.ptif/full/2000,/0/default.jpg
+335	p0335-R06	5	又	右中	小黑點	未定	在欄中「又」字右側，約與字身上半齊；旁邊欄文字為「胃氣先」。	p0335-R06-c0005-right-middle-unclassified-1	1271,446,1434,577	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00335_0.ptif/full/2000,/0/default.jpg
+336	p0336-L09	1	依	左下	●	未定		p0336-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00336_0.ptif/full/2000,/0/default.jpg
+337	p0337-L07	18	吉	右下	丨	未定		p0337-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00337_0.ptif/full/2000,/0/default.jpg
+337	p0337-L09	1	藏	左下	●	未定		p0337-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00337_0.ptif/full/2000,/0/default.jpg
+337	p0337-L09	18	一	右下	丨	未定		p0337-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00337_0.ptif/full/2000,/0/default.jpg
+337	p0337-R01	3	爲	右下	淺紅小點	未定	在「爲」字右下，下一字為「積」。原著錄的圓點形與此處所見位置相符，色澤為淺紅。	p0337-R01-c0003-right-lower-unclassified-1	1591,358,1848,486	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00337_0.ptif/full/2000,/0/default.jpg
+337	p0337-R08	1	谿	左下	●	未定		p0337-R08-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00337_0.ptif/full/2000,/0/default.jpg
+338	p0338-L09	1	難	左下	●	未定		p0338-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00338_0.ptif/full/2000,/0/default.jpg
+338	p0338-R01	1	府	右下	小褐點	未定	位於外側首欄首字右下，下一字為「相」。	p0338-R01-c0001-right-lower-unclassified-1	1587,0,1843,431	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00338_0.ptif/full/2000,/0/default.jpg
+338	p0338-R03	18	二	右下	丨	未定		p0338-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00338_0.ptif/full/2000,/0/default.jpg
+338	p0338-R08	18	十	右下	丨	未定		p0338-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00338_0.ptif/full/2000,/0/default.jpg
+339	p0339-L01	18	太	右下	丨	未定		p0339-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00339_0.ptif/full/2000,/0/default.jpg
+339	p0339-L06	18	甲	右下	丨	未定		p0339-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00339_0.ptif/full/2000,/0/default.jpg
+339	p0339-L09	1	氣	左下	小黑點	未定	位於外側首字左下，正值「氣家」兩字之間。	p0339-L09-c0001-left-lower-unclassified-1	202,0,461,437	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00339_0.ptif/full/2000,/0/default.jpg
+339	p0339-R04	15	之	左下	●	未定		p0339-R04-c0015-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00339_0.ptif/full/2000,/0/default.jpg
+340	p0340-L01	18	之	右下	丨	未定		p0340-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00340_0.ptif/full/2000,/0/default.jpg
+340	p0340-L04	18	之	右下	丨	未定		p0340-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00340_0.ptif/full/2000,/0/default.jpg
+341	p0341-L04	18	一	右下	丨	未定		p0341-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00341_0.ptif/full/2000,/0/default.jpg
+341	p0341-L07	18	五	右下	丨	未定		p0341-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00341_0.ptif/full/2000,/0/default.jpg
+341	p0341-L09	1	于	左下	●	未定		p0341-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00341_0.ptif/full/2000,/0/default.jpg
+341	p0341-R01	1	平	右下	●	未定		p0341-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00341_0.ptif/full/2000,/0/default.jpg
+341	p0341-R03	18	之	右下	丨	未定		p0341-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00341_0.ptif/full/2000,/0/default.jpg
+342	p0342-L09	1	至	左下	●	未定		p0342-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00342_0.ptif/full/2000,/0/default.jpg
+342	p0342-R08	18	少	右下	丨	未定		p0342-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00342_0.ptif/full/2000,/0/default.jpg
+343	p0343-L08	18	必	右下	丨	未定		p0343-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00343_0.ptif/full/2000,/0/default.jpg
+343	p0343-L09	1	然	左下	曲線痕	未定	曲線自左側書口跨過欄線，止於首字「然」左方。	p0343-L09-c0001-left-lower-unclassified-1	163,0,420,444	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00343_0.ptif/full/2000,/0/default.jpg
+343	p0343-L09	18	介	右下	丨	未定		p0343-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00343_0.ptif/full/2000,/0/default.jpg
+343	p0343-R01	1	散	右下	曲線痕	未定	曲線自右側書口跨過欄線，伸至首字「散」右方。	p0343-R01-c0001-right-lower-unclassified-1	1553,0,1811,436	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00343_0.ptif/full/2000,/0/default.jpg
+344	p0344-L09	1	靜	左下	╮	未定		p0344-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00344_0.ptif/full/2000,/0/default.jpg
+344	p0344-R01	1	賓	右下	╭	未定		p0344-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00344_0.ptif/full/2000,/0/default.jpg
+344	p0344-R08	18	太	右下	丨	未定		p0344-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00344_0.ptif/full/2000,/0/default.jpg
+345	p0345-L09	1	妙	左下	╮	未定		p0345-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00345_0.ptif/full/2000,/0/default.jpg
+345	p0345-R01	1	得	右下	╭	未定		p0345-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00345_0.ptif/full/2000,/0/default.jpg
+345	p0345-R03	18	朱	右下	丨	未定		p0345-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00345_0.ptif/full/2000,/0/default.jpg
+345	p0345-R04	18	天	右下	丨	未定		p0345-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00345_0.ptif/full/2000,/0/default.jpg
+347	p0347-L06	18	浮	左下	丨	未定		p0347-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00347_0.ptif/full/2000,/0/default.jpg
+347	p0347-R05	7	綱	左下	丶	未定		p0347-R05-c0007-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00347_0.ptif/full/2000,/0/default.jpg
+347	p0347-R09	5	也	右下	●	未定		p0347-R09-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00347_0.ptif/full/2000,/0/default.jpg
+348	p0348-L09	17	寒	左下	中	未定		p0348-L09-c0017-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00348_0.ptif/full/2000,/0/default.jpg
+349	p0349-L05	18	丁	右下	丨	未定		p0349-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00349_0.ptif/full/2000,/0/default.jpg
+349	p0349-R01	1	也	右下	●	未定		p0349-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00349_0.ptif/full/2000,/0/default.jpg
+350	p0350-L09	1	第	左下	●	未定		p0350-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00350_0.ptif/full/2000,/0/default.jpg
+351	p0351-R02	18	一	右下	丨	未定		p0351-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00351_0.ptif/full/2000,/0/default.jpg
+351	p0351-R03	18	鬱	右下	丨	未定		p0351-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00351_0.ptif/full/2000,/0/default.jpg
+351	p0351-R05	18	之	左下	丨	未定		p0351-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00351_0.ptif/full/2000,/0/default.jpg
+352	p0352-R04	18	是	左下	丨	未定		p0352-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00352_0.ptif/full/2000,/0/default.jpg
+352	p0352-R05	18	腎	右下	丨	未定		p0352-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00352_0.ptif/full/2000,/0/default.jpg
+353	p0353-L05	2	人	左下	丨	未定		p0353-L05-c0002-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00353_0.ptif/full/2000,/0/default.jpg
+353	p0353-R01	18	一	右下	丨	未定		p0353-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00353_0.ptif/full/2000,/0/default.jpg
+353	p0353-R08	18	之	左下	丨	未定		p0353-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00353_0.ptif/full/2000,/0/default.jpg
+354	p0354-R02	18	有	右下	丨	未定		p0354-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00354_0.ptif/full/2000,/0/default.jpg
+354	p0354-R06	18	十	右下	丨	未定		p0354-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00354_0.ptif/full/2000,/0/default.jpg
+355	p0355-L09	1	曰	左下	●	未定		p0355-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00355_0.ptif/full/2000,/0/default.jpg
+355	p0355-R06	3	間	右下	〃	未定		p0355-R06-c0003-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00355_0.ptif/full/2000,/0/default.jpg
+356	p0356-R01	1	相	右下	○	未定		p0356-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00356_0.ptif/full/2000,/0/default.jpg
+357	p0357-L03	18	吟	左下	丨	未定		p0357-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00357_0.ptif/full/2000,/0/default.jpg
+357	p0357-L05	18	之	左下	丨	未定		p0357-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00357_0.ptif/full/2000,/0/default.jpg
+357	p0357-R01	1	病	右下	●	未定		p0357-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00357_0.ptif/full/2000,/0/default.jpg
+358	p0358-L09	1	中	左下	○	未定		p0358-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00358_0.ptif/full/2000,/0/default.jpg
+358	p0358-R01	1	再	右下	小空心圈形	未定	外側首字「再」右下，下一字「思」。	p0358-R01-c0001-right-lower-unclassified-1	1551,0,1805,419	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00358_0.ptif/full/2000,/0/default.jpg
+359	p0359-L04	18	此	左下	丨	未定		p0359-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00359_0.ptif/full/2000,/0/default.jpg
+359	p0359-L09	1	其	左下	○	未定		p0359-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00359_0.ptif/full/2000,/0/default.jpg
+359	p0359-R01	1	論	右下	●	未定		p0359-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00359_0.ptif/full/2000,/0/default.jpg
+359	p0359-R06	18	之	左下	丨	未定		p0359-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00359_0.ptif/full/2000,/0/default.jpg
+360	p0360-R02	18	患	左下	丨	未定		p0360-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00360_0.ptif/full/2000,/0/default.jpg
+361	p0361-L03	18	脉	左下	丨	未定		p0361-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+361	p0361-L04	18	之	左下	丨	未定		p0361-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+361	p0361-L08	18	之	左下	丨	未定		p0361-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+361	p0361-L09	1	脉	左下	●	未定		p0361-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+361	p0361-R05	18	予	左下	丨	未定		p0361-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+361	p0361-R07	1	訝	右下	ノ	未定		p0361-R07-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00361_0.ptif/full/2000,/0/default.jpg
+362	p0362-L09	1	不	左下	小黑點	未定	位於外側首字左下，正值「不欲」兩字之間。	p0362-L09-c0001-left-lower-unclassified-1	171,0,427,435	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00362_0.ptif/full/2000,/0/default.jpg
+362	p0362-R01	1	日	右下	小黑點	未定	位於外側首欄首字「日」右下，下一字為「又」。	p0362-R01-c0001-right-lower-unclassified-1	1559,0,1818,419	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00362_0.ptif/full/2000,/0/default.jpg
+363	p0363-L07	18	子	左下	丨	未定		p0363-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00363_0.ptif/full/2000,/0/default.jpg
+363	p0363-L09	1	有	左下	●	未定		p0363-L09-c0001-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00363_0.ptif/full/2000,/0/default.jpg
+363	p0363-R01	1	積	右下	●	未定		p0363-R01-c0001-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00363_0.ptif/full/2000,/0/default.jpg
+364	p0364-L09	2	之	左下	黑色橫斜痕	未定	在「之」字上緣有橫斜痕連同點狀端部，紙面來源未定。	p0364-L09-c0002-left-lower-unclassified-1	174,307,430,436	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00364_0.ptif/full/2000,/0/default.jpg
+365	p0365-L03	18	往	左下	丨	未定		p0365-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00365_0.ptif/full/2000,/0/default.jpg
+365	p0365-L04	18	珠	左下	丨	未定		p0365-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00365_0.ptif/full/2000,/0/default.jpg
+365	p0365-R05	18	而	左下	丨	未定		p0365-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F06%2FRB00000903_00365_0.ptif/full/2000,/0/default.jpg
+371	p0371-R04	18	是	左下	丨	未定		p0371-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00371_0.ptif/full/2000,/0/default.jpg
+372	p0372-L04	18	然	左下	丨	未定		p0372-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00372_0.ptif/full/2000,/0/default.jpg
+372	p0372-R05	18	孔	右下	丨	未定		p0372-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00372_0.ptif/full/2000,/0/default.jpg
+373	p0373-R05	18	其	左下	丨	未定		p0373-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00373_0.ptif/full/2000,/0/default.jpg
+374	p0374-L09	18	以	左下	丨	未定		p0374-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00374_0.ptif/full/2000,/0/default.jpg
+374	p0374-R05	18	心	左下	丨	未定		p0374-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00374_0.ptif/full/2000,/0/default.jpg
+375	p0375-L01	18	不	左下	丨	未定		p0375-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00375_0.ptif/full/2000,/0/default.jpg
+375	p0375-R04	18	便	左下	丨	未定		p0375-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00375_0.ptif/full/2000,/0/default.jpg
+377	p0377-R03	18	不	左下	丨	未定		p0377-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00377_0.ptif/full/2000,/0/default.jpg
+378	p0378-R02	18	後	左下	丨	未定		p0378-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00378_0.ptif/full/2000,/0/default.jpg
+379	p0379-L05	18	何	左下	丨	未定		p0379-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00379_0.ptif/full/2000,/0/default.jpg
+379	p0379-L08	18	身	左下	丨	未定		p0379-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00379_0.ptif/full/2000,/0/default.jpg
+379	p0379-R09	18	也	左下	丨	未定		p0379-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00379_0.ptif/full/2000,/0/default.jpg
+380	p0380-L06	18	癸	左下	丨	未定		p0380-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00380_0.ptif/full/2000,/0/default.jpg
+380	p0380-L09	18	身	左下	丨	未定		p0380-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00380_0.ptif/full/2000,/0/default.jpg
+381	p0381-L08	18	其	左下	丨	未定		p0381-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00381_0.ptif/full/2000,/0/default.jpg
+381	p0381-R02	18	七	左下	丨	未定		p0381-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00381_0.ptif/full/2000,/0/default.jpg
+381	p0381-R04	18	一	左下	丨	未定		p0381-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00381_0.ptif/full/2000,/0/default.jpg
+381	p0381-R09	18	之	左下	丨	未定		p0381-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00381_0.ptif/full/2000,/0/default.jpg
+382	p0382-L01	18	修	左下	丨	未定		p0382-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00382_0.ptif/full/2000,/0/default.jpg
+382	p0382-L07	18	神	左下	丨	未定		p0382-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00382_0.ptif/full/2000,/0/default.jpg
+382	p0382-R02	18	又	左下	丨	未定		p0382-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00382_0.ptif/full/2000,/0/default.jpg
+383	p0383-L01	18	委	左下	丨	未定		p0383-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00383_0.ptif/full/2000,/0/default.jpg
+383	p0383-L02	18	愼	左下	丨	未定		p0383-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00383_0.ptif/full/2000,/0/default.jpg
+384	p0384-L01	18	天	左下	丨	未定		p0384-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00384_0.ptif/full/2000,/0/default.jpg
+384	p0384-L03	18	而	左下	丨	未定		p0384-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00384_0.ptif/full/2000,/0/default.jpg
+384	p0384-L05	18	其	左下	丨	未定		p0384-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00384_0.ptif/full/2000,/0/default.jpg
+384	p0384-R05	18	深	左下	丨	未定		p0384-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00384_0.ptif/full/2000,/0/default.jpg
+384	p0384-R08	18	之	左下	丨	未定		p0384-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00384_0.ptif/full/2000,/0/default.jpg
+385	p0385-L05	18	四	左下	丨	未定		p0385-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00385_0.ptif/full/2000,/0/default.jpg
+386	p0386-R09	18	學	左下	丨	未定		p0386-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00386_0.ptif/full/2000,/0/default.jpg
+388	p0388-R06	18	大	左下	丨	未定		p0388-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00388_0.ptif/full/2000,/0/default.jpg
+388	p0388-R09	18	處	左下	丨	未定		p0388-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00388_0.ptif/full/2000,/0/default.jpg
+389	p0389-L06	18	攝	左下	丨	未定		p0389-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00389_0.ptif/full/2000,/0/default.jpg
+390	p0390-L08	18	吾	左下	丨	未定		p0390-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00390_0.ptif/full/2000,/0/default.jpg
+390	p0390-R02	18	張	左下	丨	未定		p0390-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00390_0.ptif/full/2000,/0/default.jpg
+392	p0392-L07	18	四	左下	丨	未定		p0392-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00392_0.ptif/full/2000,/0/default.jpg
+393	p0393-L01	18	宜	左下	丨	未定		p0393-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00393_0.ptif/full/2000,/0/default.jpg
+393	p0393-R09	18	心	左下	丨	未定		p0393-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00393_0.ptif/full/2000,/0/default.jpg
+394	p0394-L03	18	其	左下	丨	未定		p0394-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00394_0.ptif/full/2000,/0/default.jpg
+394	p0394-L05	18	又	左下	丨	未定		p0394-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00394_0.ptif/full/2000,/0/default.jpg
+394	p0394-L06	18	手	左下	丨	未定		p0394-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00394_0.ptif/full/2000,/0/default.jpg
+396	p0396-L04	18	一	左下	丨	未定		p0396-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00396_0.ptif/full/2000,/0/default.jpg
+397	p0397-R09	18	惑	左下	丨	未定		p0397-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00397_0.ptif/full/2000,/0/default.jpg
+398	p0398-L05	16	乎	左下	丨	未定		p0398-L05-c0016-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00398_0.ptif/full/2000,/0/default.jpg
+399	p0399-R06	18	存	左下	丨	未定		p0399-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00399_0.ptif/full/2000,/0/default.jpg
+400	p0400-L01	18	道	左下	丨	未定		p0400-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00400_0.ptif/full/2000,/0/default.jpg
+400	p0400-L07	18	能	左下	丨	未定		p0400-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00400_0.ptif/full/2000,/0/default.jpg
+401	p0401-L01	18	張	左下	丨	未定		p0401-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00401_0.ptif/full/2000,/0/default.jpg
+401	p0401-L05	18	豈	左下	丨	未定		p0401-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00401_0.ptif/full/2000,/0/default.jpg
+402	p0402-R06	18	亦	左下	丨	未定		p0402-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00402_0.ptif/full/2000,/0/default.jpg
+403	p0403-L03	18	邪	左下	丨	未定		p0403-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00403_0.ptif/full/2000,/0/default.jpg
+403	p0403-L05	18	朱	左下	丨	未定		p0403-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00403_0.ptif/full/2000,/0/default.jpg
+403	p0403-R02	18	死	左下	丨	未定		p0403-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00403_0.ptif/full/2000,/0/default.jpg
+403	p0403-R04	18	所	左下	丨	未定		p0403-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00403_0.ptif/full/2000,/0/default.jpg
+404	p0404-L01	18	得	左下	丨	未定		p0404-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00404_0.ptif/full/2000,/0/default.jpg
+404	p0404-L02	18	吾	左下	丨	未定		p0404-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00404_0.ptif/full/2000,/0/default.jpg
+404	p0404-L06	18	血	左下	丨	未定		p0404-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00404_0.ptif/full/2000,/0/default.jpg
+404	p0404-L08	18	士	左下	丨	未定		p0404-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00404_0.ptif/full/2000,/0/default.jpg
+405	p0405-L01	18	小	左下	丨	未定		p0405-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+405	p0405-L02	18	士	左下	丨	未定		p0405-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+405	p0405-L03	18	予	左下	丨	未定		p0405-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+405	p0405-L06	18	人	左下	丨	未定		p0405-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+405	p0405-R02	18	其	左下	丨	未定		p0405-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+405	p0405-R09	18	病	左下	丨	未定		p0405-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00405_0.ptif/full/2000,/0/default.jpg
+406	p0406-L02	18	之	左下	丨	未定		p0406-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00406_0.ptif/full/2000,/0/default.jpg
+406	p0406-L06	18	靜	左下	丨	未定		p0406-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00406_0.ptif/full/2000,/0/default.jpg
+406	p0406-L08	18	之	左下	丨	未定		p0406-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00406_0.ptif/full/2000,/0/default.jpg
+406	p0406-R06	18	不	左下	丨	未定		p0406-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00406_0.ptif/full/2000,/0/default.jpg
+407	p0407-L01	18	血	左下	丨	未定		p0407-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00407_0.ptif/full/2000,/0/default.jpg
+408	p0408-L02	18	嘗	左下	丨	未定		p0408-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-L03	18	凡	左下	丨	未定		p0408-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-L06	18	太	左下	丨	未定		p0408-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-L07	18	予	左下	丨	未定		p0408-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-L08	18	恒	左下	丨	未定		p0408-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-L09	18	凝	左下	丨	未定		p0408-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-R07	18	聖	左下	丨	未定		p0408-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+408	p0408-R09	18	宗	左下	丨	未定		p0408-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00408_0.ptif/full/2000,/0/default.jpg
+409	p0409-L03	18	豈	左下	丨	未定		p0409-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+409	p0409-L05	18	寐	左下	丨	未定		p0409-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+409	p0409-R02	18	不	左下	丨	未定		p0409-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+409	p0409-R03	18	衣	左下	丨	未定		p0409-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+409	p0409-R04	18	寢	左下	丨	未定		p0409-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+409	p0409-R09	18	百	左下	丨	未定		p0409-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00409_0.ptif/full/2000,/0/default.jpg
+410	p0410-L03	18	動	左下	丨	未定		p0410-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00410_0.ptif/full/2000,/0/default.jpg
+410	p0410-L04	18	心	左下	丨	未定		p0410-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00410_0.ptif/full/2000,/0/default.jpg
+410	p0410-R09	18	不	左下	丨	未定		p0410-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00410_0.ptif/full/2000,/0/default.jpg
+411	p0411-L06	18	之	左下	丨	未定		p0411-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00411_0.ptif/full/2000,/0/default.jpg
+411	p0411-R09	18	罪	左下	丨	未定		p0411-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00411_0.ptif/full/2000,/0/default.jpg
+412	p0412-L03	18	水	左下	丨	未定		p0412-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00412_0.ptif/full/2000,/0/default.jpg
+412	p0412-R02	18	天	左下	丨	未定		p0412-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00412_0.ptif/full/2000,/0/default.jpg
+412	p0412-R06	18	之	左下	丨	未定		p0412-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00412_0.ptif/full/2000,/0/default.jpg
+413	p0413-L03	18	瘡	左下	丨	未定		p0413-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00413_0.ptif/full/2000,/0/default.jpg
+413	p0413-L06	18	之	左下	丨	未定		p0413-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00413_0.ptif/full/2000,/0/default.jpg
+413	p0413-R01	18	罕	左下	丨	未定		p0413-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00413_0.ptif/full/2000,/0/default.jpg
+413	p0413-R07	18	奉	左下	丨	未定		p0413-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00413_0.ptif/full/2000,/0/default.jpg
+414	p0414-L06	18	供	左下	丨	未定		p0414-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00414_0.ptif/full/2000,/0/default.jpg
+414	p0414-L09	18	七	左下	丨	未定		p0414-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00414_0.ptif/full/2000,/0/default.jpg
+414	p0414-R02	18	也	左下	丨	未定		p0414-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00414_0.ptif/full/2000,/0/default.jpg
+414	p0414-R04	18	穢	左下	丨	未定		p0414-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00414_0.ptif/full/2000,/0/default.jpg
+414	p0414-R08	18	四	左下	丨	未定		p0414-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00414_0.ptif/full/2000,/0/default.jpg
+415	p0415-L01	18	後	左下	丨	未定		p0415-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00415_0.ptif/full/2000,/0/default.jpg
+415	p0415-L02	18	之	左下	丨	未定		p0415-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00415_0.ptif/full/2000,/0/default.jpg
+415	p0415-L05	18	託	左下	丨	未定		p0415-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00415_0.ptif/full/2000,/0/default.jpg
+415	p0415-R09	18	湯	左下	丨	未定		p0415-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00415_0.ptif/full/2000,/0/default.jpg
+416	p0416-L03	18	氣	左下	丨	未定		p0416-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00416_0.ptif/full/2000,/0/default.jpg
+416	p0416-R04	18	盤	左下	丨	未定		p0416-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00416_0.ptif/full/2000,/0/default.jpg
+417	p0417-L02	18	柱	左下	丨	未定		p0417-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00417_0.ptif/full/2000,/0/default.jpg
+417	p0417-L05	18	恐	左下	丨	未定		p0417-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00417_0.ptif/full/2000,/0/default.jpg
+417	p0417-R09	18	閉	左下	丨	未定		p0417-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00417_0.ptif/full/2000,/0/default.jpg
+418	p0418-R01	18	者	左下	丨	未定		p0418-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00418_0.ptif/full/2000,/0/default.jpg
+418	p0418-R04	18	正	左下	丨	未定		p0418-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00418_0.ptif/full/2000,/0/default.jpg
+419	p0419-L05	18	丹	左下	丨	未定		p0419-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00419_0.ptif/full/2000,/0/default.jpg
+419	p0419-L07	18	綿	左下	丨	未定		p0419-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00419_0.ptif/full/2000,/0/default.jpg
+419	p0419-R01	18	綿	左下	丨	未定		p0419-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00419_0.ptif/full/2000,/0/default.jpg
+419	p0419-R02	18	雖	左下	丨	未定		p0419-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00419_0.ptif/full/2000,/0/default.jpg
+419	p0419-R07	18	感	左下	丨	未定		p0419-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00419_0.ptif/full/2000,/0/default.jpg
+420	p0420-L06	18	子	左下	丨	未定		p0420-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00420_0.ptif/full/2000,/0/default.jpg
+420	p0420-R06	18	布	左下	丨	未定		p0420-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00420_0.ptif/full/2000,/0/default.jpg
+421	p0421-R08	18	一	左下	丨	未定		p0421-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00421_0.ptif/full/2000,/0/default.jpg
+422	p0422-L02	18	之	左下	丨	未定		p0422-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+422	p0422-L03	18	之	左下	丨	未定		p0422-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+422	p0422-L05	18	其	左下	丨	未定		p0422-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+422	p0422-L07	18	之	左下	丨	未定		p0422-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+422	p0422-R01	18	身	左下	丨	未定		p0422-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+422	p0422-R05	18	移	左下	丨	未定		p0422-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00422_0.ptif/full/2000,/0/default.jpg
+423	p0423-L07	18	於	左下	丨	未定		p0423-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00423_0.ptif/full/2000,/0/default.jpg
+423	p0423-R06	18	外	左下	丨	未定		p0423-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00423_0.ptif/full/2000,/0/default.jpg
+423	p0423-R07	18	自	左下	丨	未定		p0423-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00423_0.ptif/full/2000,/0/default.jpg
+423	p0423-R08	18	羗	左下	丨	未定		p0423-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00423_0.ptif/full/2000,/0/default.jpg
+423	p0423-R09	18	二	左下	丨	未定		p0423-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00423_0.ptif/full/2000,/0/default.jpg
+424	p0424-L07	5	寧	右下	口形	未定		p0424-L07-c0005-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00424_0.ptif/full/2000,/0/default.jpg
+424	p0424-R08	18	常	左下	丨	未定		p0424-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00424_0.ptif/full/2000,/0/default.jpg
+426	p0426-R06	18	也	左下	丨	未定		p0426-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F07%2FRB00000903_00426_0.ptif/full/2000,/0/default.jpg
+435	p0435-R04	18	忠	左下	丨	未定		p0435-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00435_0.ptif/full/2000,/0/default.jpg
+436	p0436-L01	18	不	左下	丨	未定		p0436-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00436_0.ptif/full/2000,/0/default.jpg
+436	p0436-L09	18	怪	右下	共形	未定		p0436-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00436_0.ptif/full/2000,/0/default.jpg
+436	p0436-R08	18	不	左下	丨	未定		p0436-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00436_0.ptif/full/2000,/0/default.jpg
+436	p0436-R09	18	從	左下	丨	未定		p0436-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00436_0.ptif/full/2000,/0/default.jpg
+437	p0437-R03	18	之	左下	丨	未定		p0437-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00437_0.ptif/full/2000,/0/default.jpg
+437	p0437-R08	18	則	左下	丨	未定		p0437-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00437_0.ptif/full/2000,/0/default.jpg
+438	p0438-R06	18	其	左下	丨	未定		p0438-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00438_0.ptif/full/2000,/0/default.jpg
+438	p0438-R07	18	氣	左下	丨	未定		p0438-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00438_0.ptif/full/2000,/0/default.jpg
+439	p0439-R03	18	理	右下	丨	未定		p0439-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00439_0.ptif/full/2000,/0/default.jpg
+439	p0439-R06	18	壯	右下	丨	未定		p0439-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00439_0.ptif/full/2000,/0/default.jpg
+440	p0440-R08	18	其	左下	丨	未定		p0440-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00440_0.ptif/full/2000,/0/default.jpg
+441	p0441-R01	18	本	右下	丨	未定		p0441-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00441_0.ptif/full/2000,/0/default.jpg
+442	p0442-L02	18	食	左下	丨	未定		p0442-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00442_0.ptif/full/2000,/0/default.jpg
+442	p0442-L07	18	最	左下	丨	未定		p0442-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00442_0.ptif/full/2000,/0/default.jpg
+442	p0442-R03	18	氣	左下	丨	未定		p0442-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00442_0.ptif/full/2000,/0/default.jpg
+442	p0442-R09	18	相	左下	丨	未定		p0442-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00442_0.ptif/full/2000,/0/default.jpg
+443	p0443-L01	18	聖	右下	丨	未定		p0443-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00443_0.ptif/full/2000,/0/default.jpg
+443	p0443-L03	18	世	右下	丨	未定		p0443-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00443_0.ptif/full/2000,/0/default.jpg
+444	p0444-L06	18	胃	左下	丨	未定		p0444-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00444_0.ptif/full/2000,/0/default.jpg
+446	p0446-L07	18	熱	左下	丨	未定		p0446-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00446_0.ptif/full/2000,/0/default.jpg
+447	p0447-R01	18	河	左下	丨	未定		p0447-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00447_0.ptif/full/2000,/0/default.jpg
+449	p0449-R01	9	耳	左下	丨	未定		p0449-R01-c0009-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00449_0.ptif/full/2000,/0/default.jpg
+450	p0450-L01	18	阻	左下	丨	未定		p0450-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00450_0.ptif/full/2000,/0/default.jpg
+450	p0450-R04	18	他	左下	丨	未定		p0450-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00450_0.ptif/full/2000,/0/default.jpg
+450	p0450-R06	18	無	左下	丨	未定		p0450-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00450_0.ptif/full/2000,/0/default.jpg
+451	p0451-L07	18	是	左下	丨	未定		p0451-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00451_0.ptif/full/2000,/0/default.jpg
+453	p0453-R04	18	所	左下	丨	未定		p0453-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00453_0.ptif/full/2000,/0/default.jpg
+455	p0455-L09	18	止	左下	丨	未定		p0455-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00455_0.ptif/full/2000,/0/default.jpg
+457	p0457-L05	18	能	左下	丨	未定		p0457-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00457_0.ptif/full/2000,/0/default.jpg
+457	p0457-R02	18	世	左下	丨	未定		p0457-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00457_0.ptif/full/2000,/0/default.jpg
+457	p0457-R05	18	咳	右下	丨	未定		p0457-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00457_0.ptif/full/2000,/0/default.jpg
+458	p0458-L01	18	浮	左下	丨	未定		p0458-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00458_0.ptif/full/2000,/0/default.jpg
+458	p0458-L02	18	細	右下	丨	未定		p0458-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00458_0.ptif/full/2000,/0/default.jpg
+459	p0459-L08	18	細	左下	丨	未定		p0459-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00459_0.ptif/full/2000,/0/default.jpg
+460	p0460-L05	18	濁	左下	丨	未定		p0460-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00460_0.ptif/full/2000,/0/default.jpg
+461	p0461-L02	18	二	右下	丨	未定		p0461-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00461_0.ptif/full/2000,/0/default.jpg
+461	p0461-L05	18	飮	右下	丨	未定		p0461-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00461_0.ptif/full/2000,/0/default.jpg
+461	p0461-R01	18	之	左下	丨	未定		p0461-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00461_0.ptif/full/2000,/0/default.jpg
+461	p0461-R04	18	大	左下	丨	未定		p0461-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00461_0.ptif/full/2000,/0/default.jpg
+462	p0462-R07	18	成	左下	丨	未定		p0462-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00462_0.ptif/full/2000,/0/default.jpg
+463	p0463-R04	18	之	左下	丨	未定		p0463-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00463_0.ptif/full/2000,/0/default.jpg
+463	p0463-R08	18	則	左下	丨	未定		p0463-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00463_0.ptif/full/2000,/0/default.jpg
+464	p0464-R04	18	當	左下	丨	未定		p0464-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00464_0.ptif/full/2000,/0/default.jpg
+464	p0464-R05	18	重	左下	丨	未定		p0464-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00464_0.ptif/full/2000,/0/default.jpg
+467	p0467-L01	18	熱	左下	丨	未定		p0467-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00467_0.ptif/full/2000,/0/default.jpg
+467	p0467-L03	18	潤	左下	丨	未定		p0467-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00467_0.ptif/full/2000,/0/default.jpg
+467	p0467-R04	18	嘗	左下	丨	未定		p0467-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00467_0.ptif/full/2000,/0/default.jpg
+469	p0469-L04	18	之	左下	丨	未定		p0469-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00469_0.ptif/full/2000,/0/default.jpg
+470	p0470-L07	18	於	右下	丨	未定		p0470-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00470_0.ptif/full/2000,/0/default.jpg
+470	p0470-R02	18	蘇	右下	丨	未定		p0470-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00470_0.ptif/full/2000,/0/default.jpg
+470	p0470-R04	18	苦	右下	丨	未定		p0470-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00470_0.ptif/full/2000,/0/default.jpg
+470	p0470-R06	18	大	左下	丨	未定		p0470-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00470_0.ptif/full/2000,/0/default.jpg
+472	p0472-R09	18	之	左下	丨	未定		p0472-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00472_0.ptif/full/2000,/0/default.jpg
+473	p0473-L07	18	痃	右下	丨	未定		p0473-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00473_0.ptif/full/2000,/0/default.jpg
+473	p0473-R08	18	齒	右下	丨	未定		p0473-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00473_0.ptif/full/2000,/0/default.jpg
+474	p0474-R02	18	由	右下	丨	未定		p0474-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00474_0.ptif/full/2000,/0/default.jpg
+474	p0474-R05	18	斯	左下	丨	未定		p0474-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00474_0.ptif/full/2000,/0/default.jpg
+475	p0475-L03	18	愈	右下	丨	未定		p0475-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00475_0.ptif/full/2000,/0/default.jpg
+475	p0475-L04	18	人	左下	丨	未定		p0475-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00475_0.ptif/full/2000,/0/default.jpg
+476	p0476-R08	18	酒	左下	丨	未定		p0476-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00476_0.ptif/full/2000,/0/default.jpg
+478	p0478-R01	18	脾	右下	丨	未定		p0478-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00478_0.ptif/full/2000,/0/default.jpg
+479	p0479-L06	18	死	左下	丨	未定		p0479-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00479_0.ptif/full/2000,/0/default.jpg
+479	p0479-R05	18	浴	左下	丨	未定		p0479-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00479_0.ptif/full/2000,/0/default.jpg
+479	p0479-R07	18	五	右下	丨	未定		p0479-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00479_0.ptif/full/2000,/0/default.jpg
+479	p0479-R09	18	博	左下	丨	未定		p0479-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00479_0.ptif/full/2000,/0/default.jpg
+480	p0480-R03	18	安	左下	丨	未定		p0480-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00480_0.ptif/full/2000,/0/default.jpg
+481	p0481-L01	18	正	右下	丨	未定		p0481-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00481_0.ptif/full/2000,/0/default.jpg
+481	p0481-R03	18	之	左下	丨	未定		p0481-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00481_0.ptif/full/2000,/0/default.jpg
+481	p0481-R05	18	而	左下	丨	未定		p0481-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00481_0.ptif/full/2000,/0/default.jpg
+482	p0482-R01	18	或	左下	丨	未定		p0482-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00482_0.ptif/full/2000,/0/default.jpg
+483	p0483-R05	18	長	左下	丨	未定		p0483-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00483_0.ptif/full/2000,/0/default.jpg
+483	p0483-R07	18	之	左下	丨	未定		p0483-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00483_0.ptif/full/2000,/0/default.jpg
+484	p0484-L05	18	膠	左下	丨	未定		p0484-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00484_0.ptif/full/2000,/0/default.jpg
+484	p0484-R03	18	方	左下	丨	未定		p0484-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00484_0.ptif/full/2000,/0/default.jpg
+485	p0485-R01	18	上	左下	丨	未定		p0485-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F08%2FRB00000903_00485_0.ptif/full/2000,/0/default.jpg
+490	p0490-L01	18	之	左下	丨	未定		p0490-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00490_0.ptif/full/2000,/0/default.jpg
+491	p0491-L01	18	產	左下	丨	未定		p0491-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00491_0.ptif/full/2000,/0/default.jpg
+492	p0492-L09	18	是	左下	丨	未定		p0492-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00492_0.ptif/full/2000,/0/default.jpg
+493	p0493-L05	18	是	左下	丨	未定		p0493-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00493_0.ptif/full/2000,/0/default.jpg
+493	p0493-R04	18	二	右下	丨	未定		p0493-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00493_0.ptif/full/2000,/0/default.jpg
+493	p0493-R08	18	血	左下	丨	未定		p0493-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00493_0.ptif/full/2000,/0/default.jpg
+493	p0493-R09	18	生	左下	丨	未定		p0493-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00493_0.ptif/full/2000,/0/default.jpg
+494	p0494-R03	18	血	右下	丨	未定		p0494-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00494_0.ptif/full/2000,/0/default.jpg
+496	p0496-L02	18	則	左下	丨	未定		p0496-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00496_0.ptif/full/2000,/0/default.jpg
+496	p0496-L09	18	動	左下	丨	未定		p0496-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00496_0.ptif/full/2000,/0/default.jpg
+497	p0497-L04	18	絕	左下	丨	未定		p0497-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00497_0.ptif/full/2000,/0/default.jpg
+497	p0497-L07	18	果	左下	丨	未定		p0497-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00497_0.ptif/full/2000,/0/default.jpg
+497	p0497-R01	18	補	左下	丨	未定		p0497-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00497_0.ptif/full/2000,/0/default.jpg
+497	p0497-R02	18	於	左下	丨	未定		p0497-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00497_0.ptif/full/2000,/0/default.jpg
+497	p0497-R09	18	論	左下	丨	未定		p0497-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00497_0.ptif/full/2000,/0/default.jpg
+499	p0499-L06	7	攻	左下	丨	未定		p0499-L06-c0007-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00499_0.ptif/full/2000,/0/default.jpg
+502	p0502-L01	18	節	左下	丨	未定		p0502-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00502_0.ptif/full/2000,/0/default.jpg
+502	p0502-L09	18	之	左下	丨	未定		p0502-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00502_0.ptif/full/2000,/0/default.jpg
+502	p0502-R01	18	即	左下	丨	未定		p0502-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00502_0.ptif/full/2000,/0/default.jpg
+503	p0503-L05	18	虛	左下	丨	未定		p0503-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00503_0.ptif/full/2000,/0/default.jpg
+503	p0503-R03	18	風	左下	丨	未定		p0503-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00503_0.ptif/full/2000,/0/default.jpg
+503	p0503-R05	8	無	左下	□	未定		p0503-R05-c0008-left-lower-unclassified-1	1335,659,1353,675	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00503_0.ptif/full/2000,/0/default.jpg
+507	p0507-R02	1	一	左上	㆑	未定		p0507-R02-c0001-left-upper-unclassified-1	1541,291,1573,313	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00507_0.ptif/full/2000,/0/default.jpg
+507	p0507-R04	18	是	左下	丨	未定		p0507-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00507_0.ptif/full/2000,/0/default.jpg
+507	p0507-R05	18	來	右下	丨	未定		p0507-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00507_0.ptif/full/2000,/0/default.jpg
+507	p0507-R07	18	而	左下	丨	未定		p0507-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00507_0.ptif/full/2000,/0/default.jpg
+511	p0511-L07	18	子	左下	丨	未定		p0511-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00511_0.ptif/full/2000,/0/default.jpg
+512	p0512-L01	18	諸	左下	丨	未定		p0512-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00512_0.ptif/full/2000,/0/default.jpg
+512	p0512-R05	18	此	左下	丨	未定		p0512-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00512_0.ptif/full/2000,/0/default.jpg
+513	p0513-L04	18	志	左下	丨	未定		p0513-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00513_0.ptif/full/2000,/0/default.jpg
+516	p0516-L03	18	形	右下	丨	未定		p0516-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00516_0.ptif/full/2000,/0/default.jpg
+517	p0517-L01	18	招	右下	丨	未定		p0517-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00517_0.ptif/full/2000,/0/default.jpg
+518	p0518-R07	18	羸	右下	丨	未定		p0518-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00518_0.ptif/full/2000,/0/default.jpg
+520	p0520-R06	18	殆	左下	丨	未定		p0520-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00520_0.ptif/full/2000,/0/default.jpg
+522	p0522-L09	18	之	左下	丨	未定		p0522-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00522_0.ptif/full/2000,/0/default.jpg
+522	p0522-R06	18	治	左下	丨	未定		p0522-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00522_0.ptif/full/2000,/0/default.jpg
+523	p0523-L01	18	後	左下	丨	未定		p0523-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00523_0.ptif/full/2000,/0/default.jpg
+523	p0523-L04	18	凝	左下	丨	未定		p0523-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00523_0.ptif/full/2000,/0/default.jpg
+523	p0523-R07	18	又	左下	丨	未定		p0523-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00523_0.ptif/full/2000,/0/default.jpg
+525	p0525-R02	18	陰	左下	丨	未定		p0525-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00525_0.ptif/full/2000,/0/default.jpg
+525	p0525-R06	18	也	左下	丨	未定		p0525-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00525_0.ptif/full/2000,/0/default.jpg
+527	p0527-R01	18	今	左下	丨	未定		p0527-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00527_0.ptif/full/2000,/0/default.jpg
+528	p0528-L06	18	其	左下	丨	未定		p0528-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00528_0.ptif/full/2000,/0/default.jpg
+530	p0530-L04	18	論	左下	丨	未定		p0530-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00530_0.ptif/full/2000,/0/default.jpg
+530	p0530-L05	18	爲	右下	丨	未定		p0530-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00530_0.ptif/full/2000,/0/default.jpg
+530	p0530-L06	18	熱	右下	丨	未定		p0530-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00530_0.ptif/full/2000,/0/default.jpg
+530	p0530-L08	18	滿	右下	丨	未定		p0530-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00530_0.ptif/full/2000,/0/default.jpg
+530	p0530-L08	18	滿	左下	丨	未定		p0530-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00530_0.ptif/full/2000,/0/default.jpg
+531	p0531-R04	18	陽	右下	丨	未定		p0531-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00531_0.ptif/full/2000,/0/default.jpg
+531	p0531-R07	18	丹	左下	丨	未定		p0531-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00531_0.ptif/full/2000,/0/default.jpg
+532	p0532-L06	18	心	左下	丨	未定		p0532-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00532_0.ptif/full/2000,/0/default.jpg
+532	p0532-L08	18	何	左下	丨	未定		p0532-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00532_0.ptif/full/2000,/0/default.jpg
+532	p0532-L09	18	善	左下	丨	未定		p0532-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00532_0.ptif/full/2000,/0/default.jpg
+532	p0532-R03	18	運	右下	丨	未定		p0532-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00532_0.ptif/full/2000,/0/default.jpg
+533	p0533-L09	18	相	左下	丨	未定		p0533-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00533_0.ptif/full/2000,/0/default.jpg
+533	p0533-R06	18	疾	左下	丨	未定		p0533-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00533_0.ptif/full/2000,/0/default.jpg
+533	p0533-R07	18	番	右下	丨	未定		p0533-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00533_0.ptif/full/2000,/0/default.jpg
+533	p0533-R09	18	人	左下	丨	未定		p0533-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00533_0.ptif/full/2000,/0/default.jpg
+534	p0534-R01	18	予	左下	丨	未定		p0534-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00534_0.ptif/full/2000,/0/default.jpg
+534	p0534-R06	18	從	右下	丨	未定		p0534-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00534_0.ptif/full/2000,/0/default.jpg
+534	p0534-R08	18	脉	左下	丨	未定		p0534-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00534_0.ptif/full/2000,/0/default.jpg
+536	p0536-L01	18	十	左下	丨	未定		p0536-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00536_0.ptif/full/2000,/0/default.jpg
+536	p0536-L07	18	人	左下	丨	未定		p0536-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00536_0.ptif/full/2000,/0/default.jpg
+536	p0536-L08	18	喜	左下	丨	未定		p0536-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00536_0.ptif/full/2000,/0/default.jpg
+536	p0536-R05	18	人	左下	丨	未定		p0536-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00536_0.ptif/full/2000,/0/default.jpg
+536	p0536-R09	18	之	左下	丨	未定		p0536-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00536_0.ptif/full/2000,/0/default.jpg
+537	p0537-L06	18	失	左下	丨	未定		p0537-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00537_0.ptif/full/2000,/0/default.jpg
+538	p0538-L08	18	者	左下	丨	未定		p0538-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00538_0.ptif/full/2000,/0/default.jpg
+538	p0538-R01	18	此	左下	丨	未定		p0538-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00538_0.ptif/full/2000,/0/default.jpg
+538	p0538-R08	18	忍	左下	丨	未定		p0538-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00538_0.ptif/full/2000,/0/default.jpg
+539	p0539-L03	18	濕	右下	丨	未定		p0539-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00539_0.ptif/full/2000,/0/default.jpg
+539	p0539-L09	18	爲	左下	丨	未定		p0539-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00539_0.ptif/full/2000,/0/default.jpg
+539	p0539-R02	18	病	右下	丨	未定		p0539-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00539_0.ptif/full/2000,/0/default.jpg
+540	p0540-R01	18	悲	左下	丨	未定		p0540-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00540_0.ptif/full/2000,/0/default.jpg
+540	p0540-R02	18	名	右下	丨	未定		p0540-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00540_0.ptif/full/2000,/0/default.jpg
+540	p0540-R04	18	之	左下	丨	未定		p0540-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00540_0.ptif/full/2000,/0/default.jpg
+540	p0540-R05	18	痰	左下	丨	未定		p0540-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00540_0.ptif/full/2000,/0/default.jpg
+541	p0541-L04	18	湯	左下	丨	未定		p0541-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00541_0.ptif/full/2000,/0/default.jpg
+541	p0541-R01	18	瘡	左下	丨	未定		p0541-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00541_0.ptif/full/2000,/0/default.jpg
+541	p0541-R02	18	肥	左下	丨	未定		p0541-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00541_0.ptif/full/2000,/0/default.jpg
+541	p0541-R03	18	之	左下	丨	未定		p0541-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00541_0.ptif/full/2000,/0/default.jpg
+542	p0542-L09	18	其	左下	丨	未定		p0542-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00542_0.ptif/full/2000,/0/default.jpg
+542	p0542-R04	18	之	左下	丨	未定		p0542-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00542_0.ptif/full/2000,/0/default.jpg
+542	p0542-R05	18	治	左下	丨	未定		p0542-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00542_0.ptif/full/2000,/0/default.jpg
+543	p0543-L01	18	兩	右下	丨	未定		p0543-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00543_0.ptif/full/2000,/0/default.jpg
+543	p0543-L04	18	法	右下	丨	未定		p0543-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00543_0.ptif/full/2000,/0/default.jpg
+543	p0543-R01	18	急	右下	丨	未定		p0543-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00543_0.ptif/full/2000,/0/default.jpg
+543	p0543-R01	18	急	左下	丨	未定		p0543-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00543_0.ptif/full/2000,/0/default.jpg
+543	p0543-R09	18	處	左下	丨	未定		p0543-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00543_0.ptif/full/2000,/0/default.jpg
+544	p0544-L02	18	上	左下	丨	未定		p0544-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-L04	18	其	左下	丨	未定		p0544-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-L06	18	因	左下	丨	未定		p0544-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R01	18	病	左下	丨	未定		p0544-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R02	18	血	左下	丨	未定		p0544-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R03	18	出	左下	丨	未定		p0544-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R04	18	其	左下	丨	未定		p0544-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R05	18	問	左下	丨	未定		p0544-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R07	18	未	左下	丨	未定		p0544-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+544	p0544-R09	18	砂	右下	丨	未定		p0544-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00544_0.ptif/full/2000,/0/default.jpg
+545	p0545-R03	10	唯	右下	□	未定		p0545-R03-c0010-right-lower-unclassified-1	1539,703,1552,745	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00545_0.ptif/full/2000,/0/default.jpg
+545	p0545-R09	18	圍	左下	丨	未定		p0545-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00545_0.ptif/full/2000,/0/default.jpg
+546	p0546-L08	18	灸	左下	丨	未定		p0546-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00546_0.ptif/full/2000,/0/default.jpg
+546	p0546-R02	18	之	左下	丨	未定		p0546-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00546_0.ptif/full/2000,/0/default.jpg
+546	p0546-R04	18	予	左下	丨	未定		p0546-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00546_0.ptif/full/2000,/0/default.jpg
+546	p0546-R05	18	人	左下	丨	未定		p0546-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00546_0.ptif/full/2000,/0/default.jpg
+547	p0547-R03	18	而	左下	丨	未定		p0547-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00547_0.ptif/full/2000,/0/default.jpg
+547	p0547-R05	18	三	左下	丨	未定		p0547-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F09%2FRB00000903_00547_0.ptif/full/2000,/0/default.jpg
+550	p0550-L06	18	之	左下	丨	未定		p0550-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00550_0.ptif/full/2000,/0/default.jpg
+550	p0550-L07	12	醫	左上	●	未定		p0550-L07-c0012-left-upper-unclassified-1	414,837,423,844	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00550_0.ptif/full/2000,/0/default.jpg
+550	p0550-L09	18	君	右下	丨	未定		p0550-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00550_0.ptif/full/2000,/0/default.jpg
+551	p0551-L01	18	日	左下	丨	未定		p0551-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+551	p0551-L03	18	其	左下	丨	未定		p0551-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+551	p0551-L05	18	所	左下	丨	未定		p0551-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+551	p0551-L08	18	驗	左下	丨	未定		p0551-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+551	p0551-R07	18	人	左下	丨	未定		p0551-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+551	p0551-R08	18	散	左下	丨	未定		p0551-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00551_0.ptif/full/2000,/0/default.jpg
+552	p0552-L07	12	得	左上	●	未定		p0552-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00552_0.ptif/full/2000,/0/default.jpg
+552	p0552-R05	2	進	左上	・	未定		p0552-R05-c0002-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00552_0.ptif/full/2000,/0/default.jpg
+553	p0553-L05	9	治	左上	●	未定		p0553-L05-c0009-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00553_0.ptif/full/2000,/0/default.jpg
+553	p0553-L07	12	曰	左上	●	未定		p0553-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00553_0.ptif/full/2000,/0/default.jpg
+553	p0553-R04	1	溪	左上	●	未定		p0553-R04-c0001-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00553_0.ptif/full/2000,/0/default.jpg
+553	p0553-R04	2	治	左上	●	未定		p0553-R04-c0002-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00553_0.ptif/full/2000,/0/default.jpg
+554	p0554-L07	12	倦	左上	曲線痕	未定		p0554-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00554_0.ptif/full/2000,/0/default.jpg
+555	p0555-L07	12	同	左上	曲線痕	未定		p0555-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00555_0.ptif/full/2000,/0/default.jpg
+555	p0555-R03	7	也	右下	・	未定		p0555-R03-c0007-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00555_0.ptif/full/2000,/0/default.jpg
+556	p0556-L07	12	其	左上	曲線痕	未定		p0556-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00556_0.ptif/full/2000,/0/default.jpg
+557	p0557-L07	12	要	左上	曲線痕	未定		p0557-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00557_0.ptif/full/2000,/0/default.jpg
+558	p0558-L07	12	胸	左上	曲線痕	未定		p0558-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00558_0.ptif/full/2000,/0/default.jpg
+559	p0559-L07	12	之	左上	曲線痕	未定		p0559-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00559_0.ptif/full/2000,/0/default.jpg
+559	p0559-R04	5	汪	左上	・	未定		p0559-R04-c0005-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00559_0.ptif/full/2000,/0/default.jpg
+560	p0560-L07	12	聲	左上	曲線痕	未定		p0560-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00560_0.ptif/full/2000,/0/default.jpg
+561	p0561-L07	12	士	左上	曲線痕	未定		p0561-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00561_0.ptif/full/2000,/0/default.jpg
+562	p0562-L07	12	漢	左上	二點狀痕	未定		p0562-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00562_0.ptif/full/2000,/0/default.jpg
+562	p0562-L09	18	得	左下	曲線痕	未定		p0562-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00562_0.ptif/full/2000,/0/default.jpg
+563	p0563-L07	12	趙	左上	二點狀痕	未定		p0563-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00563_0.ptif/full/2000,/0/default.jpg
+563	p0563-L09	18	爲	左下	破紙墨痕	未定		p0563-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00563_0.ptif/full/2000,/0/default.jpg
+564	p0564-L07	10	第	左下	二點狀痕	未定		p0564-L07-c0010-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00564_0.ptif/full/2000,/0/default.jpg
+564	p0564-L09	18	載	左下	紙損墨痕	未定		p0564-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00564_0.ptif/full/2000,/0/default.jpg
+565	p0565-L07	12	以	左上	二點狀痕	未定		p0565-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00565_0.ptif/full/2000,/0/default.jpg
+565	p0565-L09	18	書	左下	紙損墨痕	未定		p0565-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00565_0.ptif/full/2000,/0/default.jpg
+566	p0566-L07	12	固	左上	二點狀痕	未定		p0566-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00566_0.ptif/full/2000,/0/default.jpg
+566	p0566-L09	18	世	左下	紙損墨痕	未定		p0566-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00566_0.ptif/full/2000,/0/default.jpg
+567	p0567-L07	13	能	左上	二點狀痕	未定		p0567-L07-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00567_0.ptif/full/2000,/0/default.jpg
+567	p0567-L09	18	肝	左下	紙損墨痕	未定		p0567-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00567_0.ptif/full/2000,/0/default.jpg
+568	p0568-L07	12	未	左上	二點狀痕	未定		p0568-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00568_0.ptif/full/2000,/0/default.jpg
+568	p0568-L08	13	誤	左上	曲線痕	未定		p0568-L08-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00568_0.ptif/full/2000,/0/default.jpg
+569	p0569-L08	7	各	右下	斜曲線	未定		p0569-L08-c0007-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00569_0.ptif/full/2000,/0/default.jpg
+570	p0570-L07	12	服	左上	二點狀痕	未定		p0570-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00570_0.ptif/full/2000,/0/default.jpg
+570	p0570-L08	13	夏	左上	曲線痕	未定		p0570-L08-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00570_0.ptif/full/2000,/0/default.jpg
+571	p0571-L07	12	又	左上	二點狀痕	未定		p0571-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00571_0.ptif/full/2000,/0/default.jpg
+571	p0571-R03	12	而	右下	●	未定		p0571-R03-c0012-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00571_0.ptif/full/2000,/0/default.jpg
+572	p0572-L07	12	曰	左上	二點狀痕	未定		p0572-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00572_0.ptif/full/2000,/0/default.jpg
+572	p0572-L09	13	効	左上	曲線痕	未定		p0572-L09-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00572_0.ptif/full/2000,/0/default.jpg
+573	p0573-L07	12	療	左上	二點狀痕	未定		p0573-L07-c0012-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00573_0.ptif/full/2000,/0/default.jpg
+573	p0573-L08	13	而	左上	曲線痕	未定		p0573-L08-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00573_0.ptif/full/2000,/0/default.jpg
+574	p0574-L07	12	减	左旁	黑點二痕	未定		p0574-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00574_0.ptif/full/2000,/0/default.jpg
+574	p0574-L08	13	曰	右上	黑點	未定		p0574-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00574_0.ptif/full/2000,/0/default.jpg
+574	p0574-R01	8	無	左旁	斜曲線	未定		p0574-R01-c0008-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00574_0.ptif/full/2000,/0/default.jpg
+574	p0574-R04	2	詳	右下	細書ノ状	未定		p0574-R04-c0002-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00574_0.ptif/full/2000,/0/default.jpg
+575	p0575-L08	11	必	右旁	黑點	未定		p0575-L08-c0011-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00575_0.ptif/full/2000,/0/default.jpg
+575	p0575-L08	12	求	右上	黑點	未定		p0575-L08-c0012-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00575_0.ptif/full/2000,/0/default.jpg
+575	p0575-L08	13	精	右上	墨痕	未定		p0575-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00575_0.ptif/full/2000,/0/default.jpg
+576	p0576-L08	13	擇	右上	黑點	未定		p0576-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00576_0.ptif/full/2000,/0/default.jpg
+576	p0576-L08	13	擇	右旁	墨痕	未定		p0576-L08-c0013-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00576_0.ptif/full/2000,/0/default.jpg
+576	p0576-R03	12	切	左旁	黑點二痕	未定		p0576-R03-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00576_0.ptif/full/2000,/0/default.jpg
+577	p0577-L08	12	此	右下	黑點	未定		p0577-L08-c0012-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00577_0.ptif/full/2000,/0/default.jpg
+577	p0577-L08	13	病	右上	墨痕	未定		p0577-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00577_0.ptif/full/2000,/0/default.jpg
+577	p0577-R03	3	一	右旁	淡墨點	未定		p0577-R03-c0003-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00577_0.ptif/full/2000,/0/default.jpg
+577	p0577-R04	9	對	左上	墨痕	未定		p0577-R04-c0009-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00577_0.ptif/full/2000,/0/default.jpg
+577	p0577-R05	10	三	右旁	淡墨點	未定		p0577-R05-c0010-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00577_0.ptif/full/2000,/0/default.jpg
+578	p0578-L07	12	其	左旁	黑點二痕	未定		p0578-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00578_0.ptif/full/2000,/0/default.jpg
+578	p0578-L08	13	二	右上	墨痕	未定		p0578-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00578_0.ptif/full/2000,/0/default.jpg
+578	p0578-R02	17	六	左下	濃墨痕	未定		p0578-R02-c0017-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00578_0.ptif/full/2000,/0/default.jpg
+579	p0579-L08	12	醫	右旁	黑點二痕	未定		p0579-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00579_0.ptif/full/2000,/0/default.jpg
+579	p0579-R02	4	不	右下	墨點	未定		p0579-R02-c0004-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00579_0.ptif/full/2000,/0/default.jpg
+579	p0579-R03	9	溪	右上	濃墨點	未定		p0579-R03-c0009-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00579_0.ptif/full/2000,/0/default.jpg
+579	p0579-R07	16	不	左旁	黑點	未定		p0579-R07-c0016-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00579_0.ptif/full/2000,/0/default.jpg
+579	p0579-R09	18	凡	右下	丨	未定		p0579-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00579_0.ptif/full/2000,/0/default.jpg
+580	p0580-L03	18	事	右下	丨	未定		p0580-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+580	p0580-L08	12	只	右旁	黑點二痕	未定		p0580-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+580	p0580-L08	13	願	右上	濃墨痕	未定		p0580-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+580	p0580-L09	6	子	左下	淡圓痕	未定		p0580-L09-c0006-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+580	p0580-R03	11	之	左旁	黑點二痕	未定		p0580-R03-c0011-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+580	p0580-R03	12	害	左下	濃墨痕	未定		p0580-R03-c0012-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00580_0.ptif/full/2000,/0/default.jpg
+581	p0581-L04	18	今	右下	丨	未定		p0581-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00581_0.ptif/full/2000,/0/default.jpg
+581	p0581-L08	12	深	右下	墨點	未定		p0581-L08-c0012-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00581_0.ptif/full/2000,/0/default.jpg
+582	p0582-L07	12	祟	左旁	黑點二痕	未定		p0582-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00582_0.ptif/full/2000,/0/default.jpg
+582	p0582-L08	12	苦	右下	濃墨痕	未定		p0582-L08-c0012-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00582_0.ptif/full/2000,/0/default.jpg
+582	p0582-R02	3	日	右上	淡墨點	未定		p0582-R02-c0003-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00582_0.ptif/full/2000,/0/default.jpg
+582	p0582-R03	12	於	左下	黑點	未定		p0582-R03-c0012-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00582_0.ptif/full/2000,/0/default.jpg
+583	p0583-L07	12	婦	左旁	黑點二痕	未定		p0583-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00583_0.ptif/full/2000,/0/default.jpg
+583	p0583-L08	13	違	右上	濃墨痕	未定		p0583-L08-c0013-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00583_0.ptif/full/2000,/0/default.jpg
+583	p0583-R03	12	與	左下	黑點	未定		p0583-R03-c0012-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00583_0.ptif/full/2000,/0/default.jpg
+584	p0584-L01	16	内	右旁	淡朱痕	未定		p0584-L01-c0016-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00584_0.ptif/full/2000,/0/default.jpg
+584	p0584-L07	12	藥	左旁	黑點二痕	未定		p0584-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00584_0.ptif/full/2000,/0/default.jpg
+584	p0584-R03	12	是	左旁	黑點二痕	未定		p0584-R03-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00584_0.ptif/full/2000,/0/default.jpg
+585	p0585-L08	9	二	右下	黑點二痕及短斜痕	未定		p0585-L08-c0009-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00585_0.ptif/full/2000,/0/default.jpg
+585	p0585-R02	12	爲	左旁	黑點二痕	未定		p0585-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00585_0.ptif/full/2000,/0/default.jpg
+585	p0585-R06	12	擁	右旁	黑點	未定		p0585-R06-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00585_0.ptif/full/2000,/0/default.jpg
+586	p0586-L07	11	人	左旁	黑點二痕	未定		p0586-L07-c0011-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00586_0.ptif/full/2000,/0/default.jpg
+586	p0586-L08	12	効	右旁	濃墨斜痕	未定		p0586-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00586_0.ptif/full/2000,/0/default.jpg
+586	p0586-R02	12	無	左旁	黑點二痕	未定		p0586-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00586_0.ptif/full/2000,/0/default.jpg
+586	p0586-R03	18	程	右下	丨	未定		p0586-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00586_0.ptif/full/2000,/0/default.jpg
+586	p0586-R06	16	智	左上	濃墨痕	未定		p0586-R06-c0016-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00586_0.ptif/full/2000,/0/default.jpg
+587	p0587-L07	12	所	左旁	黑點二痕	未定		p0587-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00587_0.ptif/full/2000,/0/default.jpg
+587	p0587-L08	12	醫	右下	濃墨斜痕	未定		p0587-L08-c0012-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00587_0.ptif/full/2000,/0/default.jpg
+587	p0587-R02	12	辭	左旁	淡墨點	未定		p0587-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00587_0.ptif/full/2000,/0/default.jpg
+588	p0588-L01	18	平	右下	丨	未定		p0588-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00588_0.ptif/full/2000,/0/default.jpg
+588	p0588-L07	12	患	左旁	長曲線痕	未定		p0588-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00588_0.ptif/full/2000,/0/default.jpg
+588	p0588-L08	12	虚	右旁	長曲線痕	未定		p0588-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00588_0.ptif/full/2000,/0/default.jpg
+588	p0588-R02	12	治	左下	紙面斜痕	未定		p0588-R02-c0012-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00588_0.ptif/full/2000,/0/default.jpg
+589	p0589-L08	12	於	右旁	紙面長曲線痕	未定		p0589-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00589_0.ptif/full/2000,/0/default.jpg
+589	p0589-L09	11	誠	右旁	濃墨短斜痕	未定		p0589-L09-c0011-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00589_0.ptif/full/2000,/0/default.jpg
+589	p0589-L09	14	天	左旁	紙面不規則痕	未定		p0589-L09-c0014-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00589_0.ptif/full/2000,/0/default.jpg
+589	p0589-R02	11	温	左下	紙面曲線痕	未定		p0589-R02-c0011-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00589_0.ptif/full/2000,/0/default.jpg
+590	p0590-L08	12	爲	右旁	紙面曲線痕	未定		p0590-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00590_0.ptif/full/2000,/0/default.jpg
+590	p0590-L09	12	藥	左旁	紙面不規則痕	未定		p0590-L09-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00590_0.ptif/full/2000,/0/default.jpg
+590	p0590-R02	12	此	左旁	紙面長曲線痕	未定		p0590-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00590_0.ptif/full/2000,/0/default.jpg
+590	p0590-R03	12	不	右旁	紙面長曲線痕	未定		p0590-R03-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00590_0.ptif/full/2000,/0/default.jpg
+591	p0591-L03	18	自	左下	丨	未定		p0591-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+591	p0591-L07	12	其	左旁	紙面長曲線痕	未定		p0591-L07-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+591	p0591-L08	12	增	右旁	紙面長曲線痕	未定		p0591-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+591	p0591-L09	12	從	左旁	紙面不規則痕	未定		p0591-L09-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+591	p0591-R01	12	全	左旁	紙面長曲線痕	未定		p0591-R01-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+591	p0591-R02	12	咒	右旁	紙面長曲線痕	未定		p0591-R02-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00591_0.ptif/full/2000,/0/default.jpg
+592	p0592-L08	11	竊	右下	紙面長曲線痕	未定		p0592-L08-c0011-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00592_0.ptif/full/2000,/0/default.jpg
+592	p0592-L09	13	學	左旁	紙面不規則痕	未定		p0592-L09-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00592_0.ptif/full/2000,/0/default.jpg
+592	p0592-R03	12	能	左旁	紙面曲線痕	未定		p0592-R03-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00592_0.ptif/full/2000,/0/default.jpg
+592	p0592-R04	12	水	右旁	濃墨圓痕	未定		p0592-R04-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00592_0.ptif/full/2000,/0/default.jpg
+592	p0592-R07	3	而	左上	淡褐色痕	未定		p0592-R07-c0003-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00592_0.ptif/full/2000,/0/default.jpg
+593	p0593-L08	12	其	左旁	紙面長曲線痕	未定		p0593-L08-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00593_0.ptif/full/2000,/0/default.jpg
+593	p0593-L09	12	益	左旁	紙面不規則痕	未定		p0593-L09-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00593_0.ptif/full/2000,/0/default.jpg
+593	p0593-R02	11	日	左下	紙面長曲線痕	未定		p0593-R02-c0011-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00593_0.ptif/full/2000,/0/default.jpg
+593	p0593-R03	12	以	右旁	紙面長曲線痕	未定		p0593-R03-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00593_0.ptif/full/2000,/0/default.jpg
+593	p0593-R07	18	舊	右下	丨	未定		p0593-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00593_0.ptif/full/2000,/0/default.jpg
+594	p0594-L08	11	寡	左旁	紙面斜曲線痕	未定		p0594-L08-c0011-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00594_0.ptif/full/2000,/0/default.jpg
+594	p0594-R01	12	患	左旁	紙面長曲線痕	未定		p0594-R01-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00594_0.ptif/full/2000,/0/default.jpg
+594	p0594-R02	12	當	右旁	紙面長曲線痕	未定		p0594-R02-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00594_0.ptif/full/2000,/0/default.jpg
+594	p0594-R06	18	語	右下	丨	未定		p0594-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00594_0.ptif/full/2000,/0/default.jpg
+595	p0595-L09	13	如	左旁	紙面曲線痕	未定		p0595-L09-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00595_0.ptif/full/2000,/0/default.jpg
+595	p0595-R01	12	家	右旁	紙面長曲線痕	未定		p0595-R01-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00595_0.ptif/full/2000,/0/default.jpg
+595	p0595-R02	11	敎	右旁	紙面細線痕	未定		p0595-R02-c0011-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00595_0.ptif/full/2000,/0/default.jpg
+595	p0595-R02	18	不	右下	丨	未定		p0595-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00595_0.ptif/full/2000,/0/default.jpg
+596	p0596-L08	7	生	左旁	紙面曲線痕	未定		p0596-L08-c0007-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00596_0.ptif/full/2000,/0/default.jpg
+596	p0596-L09	13	以	左旁	紙面長曲線痕	未定		p0596-L09-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00596_0.ptif/full/2000,/0/default.jpg
+596	p0596-R01	8	龍	左旁	紙面細線痕	未定		p0596-R01-c0008-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00596_0.ptif/full/2000,/0/default.jpg
+597	p0597-L08	18	而	右下	丨	未定		p0597-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+597	p0597-L09	13	矣	右下	下方二墨點	未定		p0597-L09-c0013-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+597	p0597-L09	13	矣	左下	紙面長曲線痕	未定		p0597-L09-c0013-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+597	p0597-R01	13	遂	左旁	紙面曲線痕	未定		p0597-R01-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+597	p0597-R02	12	談	右旁	紙面曲線痕	未定		p0597-R02-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+597	p0597-R02	18	孔	右下	丨	未定		p0597-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00597_0.ptif/full/2000,/0/default.jpg
+598	p0598-L08	12	第	左下	紙面長曲線痕	未定		p0598-L08-c0012-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00598_0.ptif/full/2000,/0/default.jpg
+598	p0598-L09	13	喪	左旁	紙面長曲線痕	未定		p0598-L09-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00598_0.ptif/full/2000,/0/default.jpg
+598	p0598-R01	6	五	左下	下方紙面曲線與墨點	未定		p0598-R01-c0006-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00598_0.ptif/full/2000,/0/default.jpg
+598	p0598-R02	12	朝	左旁	紙面長曲線痕	未定		p0598-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00598_0.ptif/full/2000,/0/default.jpg
+599	p0599-L01	10	得	右旁	紙邊濃墨點	未定		p0599-L01-c0010-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00599_0.ptif/full/2000,/0/default.jpg
+599	p0599-L08	12	往	右旁	紙面長曲線痕	未定		p0599-L08-c0012-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00599_0.ptif/full/2000,/0/default.jpg
+599	p0599-L09	13	惑	左旁	紙面不規則痕	未定		p0599-L09-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00599_0.ptif/full/2000,/0/default.jpg
+599	p0599-R01	12	者	左旁	紙面不規則痕	未定		p0599-R01-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00599_0.ptif/full/2000,/0/default.jpg
+599	p0599-R02	12	退	左旁	淡墨點	未定		p0599-R02-c0012-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00599_0.ptif/full/2000,/0/default.jpg
+600	p0600-L09	13	齋	左上	紙面長曲線痕	未定		p0600-L09-c0013-left-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00600_0.ptif/full/2000,/0/default.jpg
+600	p0600-R01	13	能	左旁	紙面不規則痕	未定		p0600-R01-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00600_0.ptif/full/2000,/0/default.jpg
+600	p0600-R02	10	矣	右下	下方墨點與斜曲線痕	未定		p0600-R02-c0010-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00600_0.ptif/full/2000,/0/default.jpg
+600	p0600-R04	14	最	右旁	濃墨點	未定		p0600-R04-c0014-right-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00600_0.ptif/full/2000,/0/default.jpg
+601	p0601-R01	13	神	左旁	紙面不規則痕	未定		p0601-R01-c0013-left-beside-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00601_0.ptif/full/2000,/0/default.jpg
+601	p0601-R02	12	有	右上	濃墨點	未定		p0601-R02-c0012-right-upper-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F10%2FRB00000903_00601_0.ptif/full/2000,/0/default.jpg
+605	p0605-L05	11	而	右下	墨點	未定		p0605-L05-c0011-right-lower-unclassified-1	574,771,590,786	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00605_0.ptif/full/2000,/0/default.jpg
+607	p0607-R08	18	其	左下	丨	未定		p0607-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00607_0.ptif/full/2000,/0/default.jpg
+608	p0608-L01	10	爲	右下	●	未定		p0608-L01-c0010-right-lower-unclassified-1	832,757,842,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00608_0.ptif/full/2000,/0/default.jpg
+608	p0608-L01	12	當	右下	●	未定		p0608-L01-c0012-right-lower-unclassified-1	834,839,845,855	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00608_0.ptif/full/2000,/0/default.jpg
+610	p0610-L01	10	不	右下	●	未定		p0610-L01-c0010-right-lower-unclassified-1	829,752,839,767	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00610_0.ptif/full/2000,/0/default.jpg
+611	p0611-L01	10	用	右下	●	未定		p0611-L01-c0010-right-lower-unclassified-1	829,756,840,772	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00611_0.ptif/full/2000,/0/default.jpg
+611	p0611-L01	12	如	右下	●	未定		p0611-L01-c0012-right-lower-unclassified-1	834,844,846,856	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00611_0.ptif/full/2000,/0/default.jpg
+613	p0613-L01	11	硝	右下	●	未定		p0613-L01-c0011-right-lower-unclassified-1	826,762,837,775	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-L01	12	大	右下	●	未定		p0613-L01-c0012-right-lower-unclassified-1	826,819,837,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-L02	18	脾	右下	丨	未定		p0613-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-L02	18	脾	左下	丨	未定		p0613-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-L07	18	陽	右下	丨	未定		p0613-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-L07	18	陽	左下	丨	未定		p0613-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-R09	10	攻	左下	●	未定		p0613-R09-c0010-left-lower-unclassified-1	1085,764,1095,777	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+613	p0613-R09	11	擊	左下	●	未定		p0613-R09-c0011-left-lower-unclassified-1	1084,815,1095,833	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00613_0.ptif/full/2000,/0/default.jpg
+614	p0614-L01	11	者	右下	●	未定		p0614-L01-c0011-right-lower-unclassified-1	826,767,838,780	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00614_0.ptif/full/2000,/0/default.jpg
+614	p0614-L01	12	買	右下	●	未定		p0614-L01-c0012-right-lower-unclassified-1	827,820,839,834	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00614_0.ptif/full/2000,/0/default.jpg
+614	p0614-L02	18	陶	右下	丨	未定		p0614-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00614_0.ptif/full/2000,/0/default.jpg
+614	p0614-L02	18	陶	左下	丨	未定		p0614-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00614_0.ptif/full/2000,/0/default.jpg
+615	p0615-L01	11	勢	右下	●	未定		p0615-L01-c0011-right-lower-unclassified-1	814,776,829,792	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00615_0.ptif/full/2000,/0/default.jpg
+615	p0615-L01	12	轉	右下	●	未定		p0615-L01-c0012-right-lower-unclassified-1	816,828,829,843	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00615_0.ptif/full/2000,/0/default.jpg
+616	p0616-L01	11	殺	右下	●	未定		p0616-L01-c0011-right-lower-unclassified-1	812,787,825,801	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00616_0.ptif/full/2000,/0/default.jpg
+616	p0616-L01	12	人	右下	●	未定		p0616-L01-c0012-right-lower-unclassified-1	812,838,824,851	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00616_0.ptif/full/2000,/0/default.jpg
+617	p0617-L01	10	一	右下	●	未定		p0617-L01-c0010-right-lower-unclassified-1	816,718,827,735	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00617_0.ptif/full/2000,/0/default.jpg
+618	p0618-L01	10	病	右下	●	未定		p0618-L01-c0010-right-lower-unclassified-1	819,766,830,781	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00618_0.ptif/full/2000,/0/default.jpg
+618	p0618-L01	12	謨	右下	●	未定		p0618-L01-c0012-right-lower-unclassified-1	819,817,832,833	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00618_0.ptif/full/2000,/0/default.jpg
+618	p0618-R09	11	而	左下	●	未定		p0618-R09-c0011-left-lower-unclassified-1	1070,770,1080,783	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00618_0.ptif/full/2000,/0/default.jpg
+619	p0619-L01	11	如	右下	●	未定		p0619-L01-c0011-right-lower-unclassified-1	830,731,845,748	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00619_0.ptif/full/2000,/0/default.jpg
+620	p0620-L01	11	守	右下	●	未定		p0620-L01-c0011-right-lower-unclassified-1	825,766,838,784	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00620_0.ptif/full/2000,/0/default.jpg
+620	p0620-L01	12	錢	右下	●	未定		p0620-L01-c0012-right-lower-unclassified-1	828,820,841,835	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00620_0.ptif/full/2000,/0/default.jpg
+621	p0621-L01	11	胎	右下	●	未定		p0621-L01-c0011-right-lower-unclassified-1	840,762,856,778	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00621_0.ptif/full/2000,/0/default.jpg
+621	p0621-L01	12	乎	右下	●	未定		p0621-L01-c0012-right-lower-unclassified-1	839,813,854,827	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00621_0.ptif/full/2000,/0/default.jpg
+626	p0626-L01	8	八	右下	●	未定		p0626-L01-c0008-right-lower-unclassified-1	861,757,874,771	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00626_0.ptif/full/2000,/0/default.jpg
+626	p0626-L01	8	八	右下	●	未定		p0626-L01-c0008-right-lower-unclassified-2	861,810,874,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00626_0.ptif/full/2000,/0/default.jpg
+627	p0627-L01	11	風	右下	●	未定		p0627-L01-c0011-right-lower-unclassified-1	859,762,870,777	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00627_0.ptif/full/2000,/0/default.jpg
+627	p0627-L01	12	雨	右下	●	未定		p0627-L01-c0012-right-lower-unclassified-1	859,818,871,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00627_0.ptif/full/2000,/0/default.jpg
+628	p0628-R09	11	有	左下	●	未定		p0628-R09-c0011-left-lower-unclassified-1	1112,763,1125,776	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00628_0.ptif/full/2000,/0/default.jpg
+628	p0628-R09	12	病	左下	●	未定		p0628-R09-c0012-left-lower-unclassified-1	1112,815,1126,829	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00628_0.ptif/full/2000,/0/default.jpg
+629	p0629-L01	11	之	右下	●	未定		p0629-L01-c0011-right-lower-unclassified-1	861,764,873,777	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00629_0.ptif/full/2000,/0/default.jpg
+629	p0629-L01	12	罪	右下	●	未定		p0629-L01-c0012-right-lower-unclassified-1	861,815,874,830	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00629_0.ptif/full/2000,/0/default.jpg
+629	p0629-R09	11	患	左下	●	未定		p0629-R09-c0011-left-lower-unclassified-1	1118,763,1128,777	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00629_0.ptif/full/2000,/0/default.jpg
+629	p0629-R09	12	其	左下	●	未定		p0629-R09-c0012-left-lower-unclassified-1	1118,816,1128,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00629_0.ptif/full/2000,/0/default.jpg
+630	p0630-L01	11	自	右下	●	未定		p0630-L01-c0011-right-lower-unclassified-1	863,764,875,780	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00630_0.ptif/full/2000,/0/default.jpg
+630	p0630-L01	12	微	右下	●	未定		p0630-L01-c0012-right-lower-unclassified-1	863,817,876,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00630_0.ptif/full/2000,/0/default.jpg
+630	p0630-L08	18	如	右下	丨	未定		p0630-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00630_0.ptif/full/2000,/0/default.jpg
+630	p0630-R09	11	於	左下	●	未定		p0630-R09-c0011-left-lower-unclassified-1	1113,760,1126,773	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00630_0.ptif/full/2000,/0/default.jpg
+630	p0630-R09	12	人	左下	●	未定		p0630-R09-c0012-left-lower-unclassified-1	1114,813,1126,827	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00630_0.ptif/full/2000,/0/default.jpg
+631	p0631-R09	11	所	左下	●	未定		p0631-R09-c0011-left-lower-unclassified-1	1108,759,1122,774	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00631_0.ptif/full/2000,/0/default.jpg
+631	p0631-R09	12	因	左下	●	未定		p0631-R09-c0012-left-lower-unclassified-1	1110,812,1122,830	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00631_0.ptif/full/2000,/0/default.jpg
+632	p0632-R02	18	天	右下	丨	未定		p0632-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00632_0.ptif/full/2000,/0/default.jpg
+632	p0632-R02	18	天	左下	丨	未定		p0632-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00632_0.ptif/full/2000,/0/default.jpg
+632	p0632-R09	11	歸	左下	●	未定		p0632-R09-c0011-left-lower-unclassified-1	1108,759,1121,774	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00632_0.ptif/full/2000,/0/default.jpg
+632	p0632-R09	12	家	左下	●	未定		p0632-R09-c0012-left-lower-unclassified-1	1109,815,1122,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00632_0.ptif/full/2000,/0/default.jpg
+633	p0633-L01	10	三	右下	●	未定		p0633-L01-c0010-right-lower-unclassified-1	857,760,866,772	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00633_0.ptif/full/2000,/0/default.jpg
+633	p0633-L01	11	日	右下	●	未定		p0633-L01-c0011-right-lower-unclassified-1	857,809,867,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00633_0.ptif/full/2000,/0/default.jpg
+633	p0633-R09	11	也	左下	●	未定		p0633-R09-c0011-left-lower-unclassified-1	1101,762,1114,775	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00633_0.ptif/full/2000,/0/default.jpg
+633	p0633-R09	12	仍	左下	●	未定		p0633-R09-c0012-left-lower-unclassified-1	1101,812,1115,827	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00633_0.ptif/full/2000,/0/default.jpg
+634	p0634-R09	10	後	左下	●	未定		p0634-R09-c0010-left-lower-unclassified-1	1109,759,1120,770	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00634_0.ptif/full/2000,/0/default.jpg
+634	p0634-R09	11	果	左下	●	未定		p0634-R09-c0011-left-lower-unclassified-1	1109,809,1122,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00634_0.ptif/full/2000,/0/default.jpg
+635	p0635-R09	10	能	左下	●	未定		p0635-R09-c0010-left-lower-unclassified-1	1109,758,1121,770	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00635_0.ptif/full/2000,/0/default.jpg
+635	p0635-R09	11	精	左下	●	未定		p0635-R09-c0011-left-lower-unclassified-1	1109,808,1121,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00635_0.ptif/full/2000,/0/default.jpg
+636	p0636-R09	10	痛	左下	●	未定		p0636-R09-c0010-left-lower-unclassified-1	1117,752,1127,765	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00636_0.ptif/full/2000,/0/default.jpg
+636	p0636-R09	11	滿	左下	●	未定		p0636-R09-c0011-left-lower-unclassified-1	1117,802,1129,814	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00636_0.ptif/full/2000,/0/default.jpg
+637	p0637-L01	10	日	右下	●	未定		p0637-L01-c0010-right-lower-unclassified-1	853,754,868,767	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00637_0.ptif/full/2000,/0/default.jpg
+637	p0637-L01	11	之	右下	●	未定		p0637-L01-c0011-right-lower-unclassified-1	853,803,868,815	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00637_0.ptif/full/2000,/0/default.jpg
+637	p0637-R09	10	便	左下	●	未定		p0637-R09-c0010-left-lower-unclassified-1	1117,751,1127,765	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00637_0.ptif/full/2000,/0/default.jpg
+637	p0637-R09	11	先	左下	●	未定		p0637-R09-c0011-left-lower-unclassified-1	1117,803,1129,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00637_0.ptif/full/2000,/0/default.jpg
+638	p0638-R09	10	標	左下	●	未定		p0638-R09-c0010-left-lower-unclassified-1	1123,750,1134,762	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00638_0.ptif/full/2000,/0/default.jpg
+638	p0638-R09	11	之	左下	●	未定		p0638-R09-c0011-left-lower-unclassified-1	1123,802,1134,813	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00638_0.ptif/full/2000,/0/default.jpg
+639	p0639-L01	11	而	右下	●	未定		p0639-L01-c0011-right-lower-unclassified-1	859,810,869,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00639_0.ptif/full/2000,/0/default.jpg
+639	p0639-R09	10	許	左下	●	未定		p0639-R09-c0010-left-lower-unclassified-1	1125,754,1138,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00639_0.ptif/full/2000,/0/default.jpg
+639	p0639-R09	11	後	左下	●	未定		p0639-R09-c0011-left-lower-unclassified-1	1125,806,1138,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00639_0.ptif/full/2000,/0/default.jpg
+640	p0640-L04	18	治	右下	丨	未定		p0640-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00640_0.ptif/full/2000,/0/default.jpg
+640	p0640-L04	18	治	左下	丨	未定		p0640-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00640_0.ptif/full/2000,/0/default.jpg
+640	p0640-R09	11	致	左下	●	未定		p0640-R09-c0011-left-lower-unclassified-1	1123,756,1134,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00640_0.ptif/full/2000,/0/default.jpg
+640	p0640-R09	12	報	左下	●	未定		p0640-R09-c0012-left-lower-unclassified-1	1123,807,1134,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00640_0.ptif/full/2000,/0/default.jpg
+641	p0641-R09	10	遂	左下	●	未定		p0641-R09-c0010-left-lower-unclassified-1	1128,761,1140,775	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00641_0.ptif/full/2000,/0/default.jpg
+641	p0641-R09	11	不	左下	●	未定		p0641-R09-c0011-left-lower-unclassified-1	1128,808,1141,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00641_0.ptif/full/2000,/0/default.jpg
+642	p0642-R09	10	則	左下	●	未定		p0642-R09-c0010-left-lower-unclassified-1	1121,758,1133,767	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00642_0.ptif/full/2000,/0/default.jpg
+642	p0642-R09	11	必	左下	●	未定		p0642-R09-c0011-left-lower-unclassified-1	1121,806,1133,816	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00642_0.ptif/full/2000,/0/default.jpg
+643	p0643-R09	10	相	左下	○	未定		p0643-R09-c0010-left-lower-unclassified-1	1125,757,1138,772	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00643_0.ptif/full/2000,/0/default.jpg
+643	p0643-R09	11	關	左下	○	未定		p0643-R09-c0011-left-lower-unclassified-1	1125,809,1139,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00643_0.ptif/full/2000,/0/default.jpg
+644	p0644-L01	10	也	右下	○	未定		p0644-L01-c0010-right-lower-unclassified-1	861,757,871,771	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00644_0.ptif/full/2000,/0/default.jpg
+644	p0644-R09	10	負	左下	○	未定		p0644-R09-c0010-left-lower-unclassified-1	1131,760,1144,775	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00644_0.ptif/full/2000,/0/default.jpg
+644	p0644-R09	11	也	左下	○	未定		p0644-R09-c0011-left-lower-unclassified-1	1131,811,1144,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00644_0.ptif/full/2000,/0/default.jpg
+645	p0645-L01	11	藥	右下	●	未定		p0645-L01-c0011-right-lower-unclassified-1	868,759,879,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00645_0.ptif/full/2000,/0/default.jpg
+645	p0645-L01	12	何	右下	●	未定		p0645-L01-c0012-right-lower-unclassified-1	868,809,880,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00645_0.ptif/full/2000,/0/default.jpg
+645	p0645-R09	10	生	左下	○	未定		p0645-R09-c0010-left-lower-unclassified-1	1132,754,1145,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00645_0.ptif/full/2000,/0/default.jpg
+645	p0645-R09	11	鬱	左下	○	未定		p0645-R09-c0011-left-lower-unclassified-1	1133,804,1145,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00645_0.ptif/full/2000,/0/default.jpg
+646	p0646-L01	11	樣	右下	○	未定		p0646-L01-c0011-right-lower-unclassified-1	872,760,881,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00646_0.ptif/full/2000,/0/default.jpg
+646	p0646-L01	12	病	右下	○	未定		p0646-L01-c0012-right-lower-unclassified-1	872,809,882,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00646_0.ptif/full/2000,/0/default.jpg
+646	p0646-R09	10	白	左下	○	未定		p0646-R09-c0010-left-lower-unclassified-1	1137,758,1150,773	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00646_0.ptif/full/2000,/0/default.jpg
+646	p0646-R09	11	爾	左下	○	未定		p0646-R09-c0011-left-lower-unclassified-1	1137,807,1150,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00646_0.ptif/full/2000,/0/default.jpg
+647	p0647-R09	10	治	左下	●	未定		p0647-R09-c0010-left-lower-unclassified-1	1134,758,1145,767	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00647_0.ptif/full/2000,/0/default.jpg
+647	p0647-R09	11	腸	左下	●	未定		p0647-R09-c0011-left-lower-unclassified-1	1134,806,1146,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00647_0.ptif/full/2000,/0/default.jpg
+648	p0648-L01	11	驚	右上	○	未定		p0648-L01-c0011-right-upper-unclassified-1	865,754,873,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+648	p0648-L01	12	悸	右上	○	未定		p0648-L01-c0012-right-upper-unclassified-1	865,804,874,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+648	p0648-L07	18	一	右下	丨	未定		p0648-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+648	p0648-L07	18	一	左下	丨	未定		p0648-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+648	p0648-R09	10	食	左下	○	未定		p0648-R09-c0010-left-lower-unclassified-1	1134,756,1147,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+648	p0648-R09	11	共	左下	○	未定		p0648-R09-c0011-left-lower-unclassified-1	1134,805,1147,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00648_0.ptif/full/2000,/0/default.jpg
+649	p0649-L01	11	數	右上	○	未定		p0649-L01-c0011-right-upper-unclassified-1	865,754,875,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00649_0.ptif/full/2000,/0/default.jpg
+649	p0649-L01	12	日	右上	○	未定		p0649-L01-c0012-right-upper-unclassified-1	865,805,875,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00649_0.ptif/full/2000,/0/default.jpg
+649	p0649-R09	10	唯	左下	○	未定		p0649-R09-c0010-left-lower-unclassified-1	1136,756,1149,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00649_0.ptif/full/2000,/0/default.jpg
+649	p0649-R09	11	先	左下	○	未定		p0649-R09-c0011-left-lower-unclassified-1	1136,806,1149,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00649_0.ptif/full/2000,/0/default.jpg
+650	p0650-R02	18	宋	右下	丨	未定		p0650-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+650	p0650-R02	18	宋	左下	丨	未定		p0650-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+650	p0650-R05	18	曰	右下	丨	未定		p0650-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+650	p0650-R05	18	曰	左下	丨	未定		p0650-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+650	p0650-R09	10	是	左下	●	未定		p0650-R09-c0010-left-lower-unclassified-1	1141,756,1150,766	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+650	p0650-R09	11	以	左下	●	未定		p0650-R09-c0011-left-lower-unclassified-1	1142,806,1151,816	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00650_0.ptif/full/2000,/0/default.jpg
+651	p0651-R09	10	甚	左下	●	未定		p0651-R09-c0010-left-lower-unclassified-1	1148,757,1159,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00651_0.ptif/full/2000,/0/default.jpg
+651	p0651-R09	11	速	左下	●	未定		p0651-R09-c0011-left-lower-unclassified-1	1148,806,1159,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00651_0.ptif/full/2000,/0/default.jpg
+652	p0652-L01	11	方	右上	○	未定		p0652-L01-c0011-right-upper-unclassified-1	872,754,886,769	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00652_0.ptif/full/2000,/0/default.jpg
+652	p0652-L01	12	加	右上	○	未定		p0652-L01-c0012-right-upper-unclassified-1	872,805,887,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00652_0.ptif/full/2000,/0/default.jpg
+652	p0652-R09	10	之	左下	●	未定		p0652-R09-c0010-left-lower-unclassified-1	1151,758,1161,772	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00652_0.ptif/full/2000,/0/default.jpg
+652	p0652-R09	11	病	左下	●	未定		p0652-R09-c0011-left-lower-unclassified-1	1151,807,1163,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00652_0.ptif/full/2000,/0/default.jpg
+653	p0653-L01	11	水	右上	○	未定		p0653-L01-c0011-right-upper-unclassified-1	874,754,885,766	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00653_0.ptif/full/2000,/0/default.jpg
+653	p0653-L01	12	後	右上	○	未定		p0653-L01-c0012-right-upper-unclassified-1	875,803,887,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00653_0.ptif/full/2000,/0/default.jpg
+653	p0653-R09	10	則	左下	●	未定		p0653-R09-c0010-left-lower-unclassified-1	1152,754,1164,767	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00653_0.ptif/full/2000,/0/default.jpg
+653	p0653-R09	11	必	左下	●	未定		p0653-R09-c0011-left-lower-unclassified-1	1152,804,1165,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00653_0.ptif/full/2000,/0/default.jpg
+654	p0654-R09	10	遠	左下	●	未定		p0654-R09-c0010-left-lower-unclassified-1	1150,756,1164,768	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F11%2FRB00000903_00654_0.ptif/full/2000,/0/default.jpg
+659	p0659-L01	12	逆	右上	●	未定		p0659-L01-c0012-right-upper-unclassified-1	823,812,836,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00659_0.ptif/full/2000,/0/default.jpg
+659	p0659-R09	10	或	左下	○	未定		p0659-R09-c0010-left-lower-unclassified-1	1128,777,1141,791	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00659_0.ptif/full/2000,/0/default.jpg
+659	p0659-R09	11	先	左下	○	未定		p0659-R09-c0011-left-lower-unclassified-1	1129,821,1142,837	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00659_0.ptif/full/2000,/0/default.jpg
+660	p0660-L01	12	能	右上	●	未定		p0660-L01-c0012-right-upper-unclassified-1	823,814,833,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00660_0.ptif/full/2000,/0/default.jpg
+660	p0660-R08	18	黃	右下	丨	未定		p0660-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00660_0.ptif/full/2000,/0/default.jpg
+660	p0660-R08	18	黃	左下	丨	未定		p0660-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00660_0.ptif/full/2000,/0/default.jpg
+660	p0660-R09	11	好	左下	○	未定		p0660-R09-c0011-left-lower-unclassified-1	1121,775,1132,789	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00660_0.ptif/full/2000,/0/default.jpg
+660	p0660-R09	12	而	左下	○	未定		p0660-R09-c0012-left-lower-unclassified-1	1121,820,1133,834	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00660_0.ptif/full/2000,/0/default.jpg
+661	p0661-L01	12	之	右上	●	未定		p0661-L01-c0012-right-upper-unclassified-1	826,812,840,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00661_0.ptif/full/2000,/0/default.jpg
+661	p0661-R09	11	偏	左下	○	未定		p0661-R09-c0011-left-lower-unclassified-1	1120,820,1132,835	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00661_0.ptif/full/2000,/0/default.jpg
+662	p0662-L01	12	爲	右上	●	未定		p0662-L01-c0012-right-upper-unclassified-1	822,812,832,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00662_0.ptif/full/2000,/0/default.jpg
+662	p0662-R09	11	謂	左下	○	未定		p0662-R09-c0011-left-lower-unclassified-1	1110,820,1121,832	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00662_0.ptif/full/2000,/0/default.jpg
+663	p0663-L01	12	之	右上	●	未定		p0663-L01-c0012-right-upper-unclassified-1	824,814,837,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00663_0.ptif/full/2000,/0/default.jpg
+663	p0663-R09	11	混	左下	○	未定		p0663-R09-c0011-left-lower-unclassified-1	1118,816,1128,830	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00663_0.ptif/full/2000,/0/default.jpg
+664	p0664-L01	12	也	右上	●	未定		p0664-L01-c0012-right-upper-unclassified-1	840,812,852,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00664_0.ptif/full/2000,/0/default.jpg
+664	p0664-R09	11	難	左下	○	未定		p0664-R09-c0011-left-lower-unclassified-1	1120,819,1130,831	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00664_0.ptif/full/2000,/0/default.jpg
+665	p0665-L01	11	也	右下	・	未定		p0665-L01-c0011-right-lower-unclassified-1	830,816,836,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00665_0.ptif/full/2000,/0/default.jpg
+665	p0665-L07	3	曰	右下	・	未定		p0665-L07-c0003-right-lower-unclassified-1	462,443,467,451	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00665_0.ptif/full/2000,/0/default.jpg
+665	p0665-R08	18	本	左下	丨	未定		p0665-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00665_0.ptif/full/2000,/0/default.jpg
+665	p0665-R09	12	八	左上	○	未定		p0665-R09-c0012-left-upper-unclassified-1	1124,816,1130,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00665_0.ptif/full/2000,/0/default.jpg
+666	p0666-L01	11	生	右下	・	未定		p0666-L01-c0011-right-lower-unclassified-1	831,816,837,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00666_0.ptif/full/2000,/0/default.jpg
+666	p0666-L02	18	若	左下	丨	未定		p0666-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00666_0.ptif/full/2000,/0/default.jpg
+666	p0666-R01	18	則	左下	丨	未定		p0666-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00666_0.ptif/full/2000,/0/default.jpg
+666	p0666-R09	12	傷	左上	○	未定		p0666-R09-c0012-left-upper-unclassified-1	1123,815,1130,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00666_0.ptif/full/2000,/0/default.jpg
+666	p0666-R09	18	之	左下	丨	未定		p0666-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00666_0.ptif/full/2000,/0/default.jpg
+667	p0667-L01	11	朱	右下	・	未定		p0667-L01-c0011-right-lower-unclassified-1	832,816,837,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00667_0.ptif/full/2000,/0/default.jpg
+667	p0667-L03	18	又	左下	丨	未定		p0667-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00667_0.ptif/full/2000,/0/default.jpg
+667	p0667-L06	18	體	左下	丨	未定		p0667-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00667_0.ptif/full/2000,/0/default.jpg
+667	p0667-R04	18	内	右下	丨	未定		p0667-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00667_0.ptif/full/2000,/0/default.jpg
+667	p0667-R09	11	瀉	左下	○	未定		p0667-R09-c0011-left-lower-unclassified-1	1121,815,1126,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00667_0.ptif/full/2000,/0/default.jpg
+668	p0668-L04	18	火	左下	丨	未定		p0668-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00668_0.ptif/full/2000,/0/default.jpg
+668	p0668-L07	18	之	右下	丨	未定		p0668-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00668_0.ptif/full/2000,/0/default.jpg
+668	p0668-R05	18	之	左下	丨	未定		p0668-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00668_0.ptif/full/2000,/0/default.jpg
+668	p0668-R09	12	害	左上	○	未定		p0668-R09-c0012-left-upper-unclassified-1	1120,814,1127,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00668_0.ptif/full/2000,/0/default.jpg
+669	p0669-L01	12	丸	右上	・	未定		p0669-L01-c0012-right-upper-unclassified-1	831,815,838,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00669_0.ptif/full/2000,/0/default.jpg
+669	p0669-L02	18	之	左下	丨	未定		p0669-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00669_0.ptif/full/2000,/0/default.jpg
+669	p0669-R09	12	女	左上	○	未定		p0669-R09-c0012-left-upper-unclassified-1	1114,813,1122,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00669_0.ptif/full/2000,/0/default.jpg
+670	p0670-L01	11	以	右下	・	未定		p0670-L01-c0011-right-lower-unclassified-1	831,815,838,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00670_0.ptif/full/2000,/0/default.jpg
+670	p0670-L04	18	主	左下	丨	未定		p0670-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00670_0.ptif/full/2000,/0/default.jpg
+670	p0670-R03	18	可	左下	丨	未定		p0670-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00670_0.ptif/full/2000,/0/default.jpg
+670	p0670-R09	12	之	左上	○	未定		p0670-R09-c0012-left-upper-unclassified-1	1115,814,1124,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00670_0.ptif/full/2000,/0/default.jpg
+670	p0670-R09	18	制	右下	丨	未定		p0670-R09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00670_0.ptif/full/2000,/0/default.jpg
+671	p0671-L01	11	水	右下	・	未定		p0671-L01-c0011-right-lower-unclassified-1	831,816,839,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00671_0.ptif/full/2000,/0/default.jpg
+671	p0671-L03	18	通	右下	丨	未定		p0671-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00671_0.ptif/full/2000,/0/default.jpg
+671	p0671-R01	18	之	左下	丨	未定		p0671-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00671_0.ptif/full/2000,/0/default.jpg
+671	p0671-R09	12	消	左上	○	未定		p0671-R09-c0012-left-upper-unclassified-1	1115,813,1123,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00671_0.ptif/full/2000,/0/default.jpg
+672	p0672-L01	11	陰	右下	・	未定		p0672-L01-c0011-right-lower-unclassified-1	831,813,837,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00672_0.ptif/full/2000,/0/default.jpg
+672	p0672-L05	18	陽	右下	丨	未定		p0672-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00672_0.ptif/full/2000,/0/default.jpg
+672	p0672-L06	18	餘	左下	丨	未定		p0672-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00672_0.ptif/full/2000,/0/default.jpg
+672	p0672-R09	12	中	左上	○	未定		p0672-R09-c0012-left-upper-unclassified-1	1112,811,1119,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00672_0.ptif/full/2000,/0/default.jpg
+673	p0673-L01	11	矣	右下	・	未定		p0673-L01-c0011-right-lower-unclassified-1	833,816,839,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00673_0.ptif/full/2000,/0/default.jpg
+673	p0673-L04	18	之	左下	丨	未定		p0673-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00673_0.ptif/full/2000,/0/default.jpg
+673	p0673-L06	18	寒	右下	丨	未定		p0673-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00673_0.ptif/full/2000,/0/default.jpg
+673	p0673-R05	18	之	左下	丨	未定		p0673-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00673_0.ptif/full/2000,/0/default.jpg
+673	p0673-R09	12	中	左上	○	未定		p0673-R09-c0012-left-upper-unclassified-1	1110,814,1117,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00673_0.ptif/full/2000,/0/default.jpg
+674	p0674-L01	12	調	右上	・	未定		p0674-L01-c0012-right-upper-unclassified-1	836,816,843,825	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+674	p0674-L05	18	保	右下	丨	未定		p0674-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+674	p0674-L09	18	下	左下	丨	未定		p0674-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+674	p0674-R03	18	以	右下	丨	未定		p0674-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+674	p0674-R04	18	配	左下	丨	未定		p0674-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+674	p0674-R09	12	非	左上	○	未定		p0674-R09-c0012-left-upper-unclassified-1	1112,812,1119,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00674_0.ptif/full/2000,/0/default.jpg
+675	p0675-L01	7	能	右上	・	未定		p0675-L01-c0007-right-upper-unclassified-1	849,571,854,579	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00675_0.ptif/full/2000,/0/default.jpg
+675	p0675-L06	18	汗	右下	丨	未定		p0675-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00675_0.ptif/full/2000,/0/default.jpg
+675	p0675-R02	18	尺	左下	丨	未定		p0675-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00675_0.ptif/full/2000,/0/default.jpg
+675	p0675-R09	12	其	左上	○	未定		p0675-R09-c0012-left-upper-unclassified-1	1116,809,1123,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00675_0.ptif/full/2000,/0/default.jpg
+676	p0676-L01	11	自	右下	・	未定		p0676-L01-c0011-right-lower-unclassified-1	862,812,867,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00676_0.ptif/full/2000,/0/default.jpg
+676	p0676-L04	18	之	左下	丨	未定		p0676-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00676_0.ptif/full/2000,/0/default.jpg
+676	p0676-L09	18	之	左下	丨	未定		p0676-L09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00676_0.ptif/full/2000,/0/default.jpg
+676	p0676-R09	12	其	左上	○	未定		p0676-R09-c0012-left-upper-unclassified-1	1107,813,1114,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00676_0.ptif/full/2000,/0/default.jpg
+676	p0676-R09	18	而	左下	丨	未定		p0676-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00676_0.ptif/full/2000,/0/default.jpg
+677	p0677-L01	12	繫	右上	・	未定		p0677-L01-c0012-right-upper-unclassified-1	844,819,851,827	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00677_0.ptif/full/2000,/0/default.jpg
+677	p0677-L01	18	然	左下	丨	未定		p0677-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00677_0.ptif/full/2000,/0/default.jpg
+677	p0677-L08	18	經	右下	丨	未定		p0677-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00677_0.ptif/full/2000,/0/default.jpg
+677	p0677-R09	12	用	左上	○	未定		p0677-R09-c0012-left-upper-unclassified-1	1122,815,1129,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00677_0.ptif/full/2000,/0/default.jpg
+678	p0678-L01	11	邪	右下	・	未定		p0678-L01-c0011-right-lower-unclassified-1	848,815,854,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00678_0.ptif/full/2000,/0/default.jpg
+678	p0678-L06	18	丹	右下	丨	未定		p0678-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00678_0.ptif/full/2000,/0/default.jpg
+678	p0678-R08	18	之	右下	丨	未定		p0678-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00678_0.ptif/full/2000,/0/default.jpg
+678	p0678-R09	12	觸	左上	○	未定		p0678-R09-c0012-left-upper-unclassified-1	1122,814,1129,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00678_0.ptif/full/2000,/0/default.jpg
+679	p0679-L01	12	甚	右上	・	未定		p0679-L01-c0012-right-upper-unclassified-1	847,816,854,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00679_0.ptif/full/2000,/0/default.jpg
+679	p0679-L07	18	之	左下	丨	未定		p0679-L07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00679_0.ptif/full/2000,/0/default.jpg
+679	p0679-R01	18	邪	右下	丨	未定		p0679-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00679_0.ptif/full/2000,/0/default.jpg
+679	p0679-R06	18	宜	右下	丨	未定		p0679-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00679_0.ptif/full/2000,/0/default.jpg
+679	p0679-R09	12	正	左上	○	未定		p0679-R09-c0012-left-upper-unclassified-1	1115,814,1122,824	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00679_0.ptif/full/2000,/0/default.jpg
+680	p0680-L01	12	得	右上	・	未定		p0680-L01-c0012-right-upper-unclassified-1	849,817,856,827	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00680_0.ptif/full/2000,/0/default.jpg
+680	p0680-L01	18	無	左下	丨	未定		p0680-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00680_0.ptif/full/2000,/0/default.jpg
+680	p0680-L04	18	前	右下	丨	未定		p0680-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00680_0.ptif/full/2000,/0/default.jpg
+680	p0680-R02	18	氣	左下	丨	未定		p0680-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00680_0.ptif/full/2000,/0/default.jpg
+680	p0680-R09	12	無	左上	○	未定		p0680-R09-c0012-left-upper-unclassified-1	1118,816,1126,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00680_0.ptif/full/2000,/0/default.jpg
+681	p0681-L01	12	而	右上	・	未定		p0681-L01-c0012-right-upper-unclassified-1	849,818,856,826	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00681_0.ptif/full/2000,/0/default.jpg
+681	p0681-R05	18	瀉	右下	丨	未定		p0681-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00681_0.ptif/full/2000,/0/default.jpg
+681	p0681-R09	12	頭	左上	○	未定		p0681-R09-c0012-left-upper-unclassified-1	1116,814,1123,823	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00681_0.ptif/full/2000,/0/default.jpg
+682	p0682-L01	18	順	右下	丨	未定		p0682-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00682_0.ptif/full/2000,/0/default.jpg
+682	p0682-L08	18	肢	右下	丨	未定		p0682-L08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00682_0.ptif/full/2000,/0/default.jpg
+682	p0682-R07	18	而	左下	丨	未定		p0682-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00682_0.ptif/full/2000,/0/default.jpg
+682	p0682-R09	12	炒	左上	○	未定		p0682-R09-c0012-left-upper-unclassified-1	1107,806,1118,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00682_0.ptif/full/2000,/0/default.jpg
+682	p0682-R09	18	而	左下	丨	未定		p0682-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00682_0.ptif/full/2000,/0/default.jpg
+683	p0683-L03	18	胎	左下	丨	未定		p0683-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00683_0.ptif/full/2000,/0/default.jpg
+683	p0683-R01	18	之	左下	丨	未定		p0683-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00683_0.ptif/full/2000,/0/default.jpg
+683	p0683-R09	12	加	左上	○	未定		p0683-R09-c0012-left-upper-unclassified-1	1108,808,1117,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00683_0.ptif/full/2000,/0/default.jpg
+684	p0684-L01	12	又	右上	・	未定		p0684-L01-c0012-right-upper-unclassified-1	838,810,844,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00684_0.ptif/full/2000,/0/default.jpg
+684	p0684-R09	12	者	左上	○	未定		p0684-R09-c0012-left-upper-unclassified-1	1110,806,1118,816	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00684_0.ptif/full/2000,/0/default.jpg
+685	p0685-L01	18	三	右下	丨	未定		p0685-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00685_0.ptif/full/2000,/0/default.jpg
+685	p0685-R08	18	愚	左下	丨	未定		p0685-R08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00685_0.ptif/full/2000,/0/default.jpg
+685	p0685-R09	12	太	左上	○	未定		p0685-R09-c0012-left-upper-unclassified-1	1110,809,1117,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00685_0.ptif/full/2000,/0/default.jpg
+685	p0685-R09	18	之	左下	丨	未定		p0685-R09-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00685_0.ptif/full/2000,/0/default.jpg
+686	p0686-L01	12	享	右上	・	未定		p0686-L01-c0012-right-upper-unclassified-1	838,809,846,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00686_0.ptif/full/2000,/0/default.jpg
+686	p0686-L03	18	其	左下	丨	未定		p0686-L03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00686_0.ptif/full/2000,/0/default.jpg
+686	p0686-L08	18	異	左下	丨	未定		p0686-L08-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00686_0.ptif/full/2000,/0/default.jpg
+686	p0686-R01	18	令	左下	丨	未定		p0686-R01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00686_0.ptif/full/2000,/0/default.jpg
+686	p0686-R09	12	至	左上	○	未定		p0686-R09-c0012-left-upper-unclassified-1	1113,808,1121,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00686_0.ptif/full/2000,/0/default.jpg
+687	p0687-R04	18	記	左下	丨	未定		p0687-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00687_0.ptif/full/2000,/0/default.jpg
+687	p0687-R05	18	熟	左下	丨	未定		p0687-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00687_0.ptif/full/2000,/0/default.jpg
+687	p0687-R06	18	之	左下	丨	未定		p0687-R06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00687_0.ptif/full/2000,/0/default.jpg
+687	p0687-R09	12	用	左上	○	未定		p0687-R09-c0012-left-upper-unclassified-1	1113,808,1121,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00687_0.ptif/full/2000,/0/default.jpg
+688	p0688-L01	5	宜	左下	テ□	未定		p0688-L01-c0005-left-lower-unclassified-1	783,481,810,512	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00688_0.ptif/full/2000,/0/default.jpg
+688	p0688-R01	18	而	右下	丨	未定		p0688-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00688_0.ptif/full/2000,/0/default.jpg
+688	p0688-R05	18	大	右下	丨	未定		p0688-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00688_0.ptif/full/2000,/0/default.jpg
+689	p0689-L01	12	骨	右上	○	未定		p0689-L01-c0012-right-upper-unclassified-1	842,808,850,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00689_0.ptif/full/2000,/0/default.jpg
+689	p0689-L04	18	人	右下	丨	未定		p0689-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00689_0.ptif/full/2000,/0/default.jpg
+689	p0689-L05	18	旺	左下	丨	未定		p0689-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00689_0.ptif/full/2000,/0/default.jpg
+689	p0689-L06	18	腹	右下	丨	未定		p0689-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00689_0.ptif/full/2000,/0/default.jpg
+689	p0689-R09	12	冷	左上	○	未定		p0689-R09-c0012-left-upper-unclassified-1	1111,808,1118,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00689_0.ptif/full/2000,/0/default.jpg
+690	p0690-L04	18	故	左下	丨	未定		p0690-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00690_0.ptif/full/2000,/0/default.jpg
+691	p0691-L04	18	廣	左下	丨	未定		p0691-L04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00691_0.ptif/full/2000,/0/default.jpg
+691	p0691-L05	18	腰	右下	丨	未定		p0691-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00691_0.ptif/full/2000,/0/default.jpg
+691	p0691-L09	11	皆	右上	・	未定		p0691-L09-c0011-right-upper-unclassified-1	349,754,356,762	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00691_0.ptif/full/2000,/0/default.jpg
+691	p0691-R02	18	愚	左下	丨	未定		p0691-R02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00691_0.ptif/full/2000,/0/default.jpg
+691	p0691-R09	12	有	左上	○	未定		p0691-R09-c0012-left-upper-unclassified-1	1115,809,1124,819	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00691_0.ptif/full/2000,/0/default.jpg
+692	p0692-L09	10	手	右下	・	未定		p0692-L09-c0010-right-lower-unclassified-1	349,754,355,763	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00692_0.ptif/full/2000,/0/default.jpg
+692	p0692-R04	18	之	左下	丨	未定		p0692-R04-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00692_0.ptif/full/2000,/0/default.jpg
+692	p0692-R07	18	靜	左下	丨	未定		p0692-R07-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00692_0.ptif/full/2000,/0/default.jpg
+692	p0692-R09	12	必	左上	○	未定		p0692-R09-c0012-left-upper-unclassified-1	1113,807,1119,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00692_0.ptif/full/2000,/0/default.jpg
+693	p0693-L01	12	有	右上	・	未定		p0693-L01-c0012-right-upper-unclassified-1	839,809,846,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00693_0.ptif/full/2000,/0/default.jpg
+693	p0693-L02	18	誤	左下	丨	未定		p0693-L02-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00693_0.ptif/full/2000,/0/default.jpg
+693	p0693-L04	18	人	右下	丨	未定		p0693-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00693_0.ptif/full/2000,/0/default.jpg
+693	p0693-R05	18	假	左下	丨	未定		p0693-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00693_0.ptif/full/2000,/0/default.jpg
+693	p0693-R09	12	論	左上	○	未定		p0693-R09-c0012-left-upper-unclassified-1	1117,808,1126,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00693_0.ptif/full/2000,/0/default.jpg
+694	p0694-R09	12	門	左上	○	未定		p0694-R09-c0012-left-upper-unclassified-1	1124,807,1133,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00694_0.ptif/full/2000,/0/default.jpg
+695	p0695-L01	18	之	左下	丨	未定		p0695-L01-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-L05	18	喘	左下	丨	未定		p0695-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-L06	18	助	左下	丨	未定		p0695-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-L09	18	多	右下	丨	未定		p0695-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-R02	18	尿	右下	丨	未定		p0695-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-R06	18	爲	右下	丨	未定		p0695-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+695	p0695-R09	12	表	左上	○	未定		p0695-R09-c0012-left-upper-unclassified-1	1122,810,1130,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00695_0.ptif/full/2000,/0/default.jpg
+696	p0696-L05	18	多	左下	丨	未定		p0696-L05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00696_0.ptif/full/2000,/0/default.jpg
+696	p0696-R03	18	相	左下	丨	未定		p0696-R03-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00696_0.ptif/full/2000,/0/default.jpg
+696	p0696-R09	12	最	左上	○	未定		p0696-R09-c0012-left-upper-unclassified-1	1116,810,1126,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00696_0.ptif/full/2000,/0/default.jpg
+697	p0697-L06	18	蠹	左下	丨	未定		p0697-L06-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00697_0.ptif/full/2000,/0/default.jpg
+697	p0697-R05	18	不	左下	丨	未定		p0697-R05-c0018-left-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00697_0.ptif/full/2000,/0/default.jpg
+698	p0698-L01	12	至	右上	○	未定		p0698-L01-c0012-right-upper-unclassified-1	853,808,858,816	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00698_0.ptif/full/2000,/0/default.jpg
+698	p0698-R09	12	故	左上	•	未定		p0698-R09-c0012-left-upper-unclassified-1	1122,811,1128,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00698_0.ptif/full/2000,/0/default.jpg
+699	p0699-L01	12	業	右上	•	未定		p0699-L01-c0012-right-upper-unclassified-1	858,810,865,818	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00699_0.ptif/full/2000,/0/default.jpg
+699	p0699-R03	18	所	右下	丨	未定		p0699-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00699_0.ptif/full/2000,/0/default.jpg
+699	p0699-R06	18	導	右下	丨	未定		p0699-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00699_0.ptif/full/2000,/0/default.jpg
+699	p0699-R08	18	積	右下	丨	未定		p0699-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00699_0.ptif/full/2000,/0/default.jpg
+700	p0700-R06	18	十	右下	丨	未定		p0700-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00700_0.ptif/full/2000,/0/default.jpg
+701	p0701-R02	12	滯	左上	•	未定		p0701-R02-c0012-left-upper-unclassified-1	1560,815,1566,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00701_0.ptif/full/2000,/0/default.jpg
+701	p0701-R07	18	内	右下	丨	未定		p0701-R07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00701_0.ptif/full/2000,/0/default.jpg
+701	p0701-R09	12	搖	左上	○	未定		p0701-R09-c0012-left-upper-unclassified-1	1120,810,1128,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00701_0.ptif/full/2000,/0/default.jpg
+702	p0702-L01	12	欲	右上	○	未定		p0702-L01-c0012-right-upper-unclassified-1	852,810,858,816	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00702_0.ptif/full/2000,/0/default.jpg
+703	p0703-L01	12	不	右上	•	未定		p0703-L01-c0012-right-upper-unclassified-1	850,811,857,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00703_0.ptif/full/2000,/0/default.jpg
+703	p0703-R09	12	減	左上	○	未定		p0703-R09-c0012-left-upper-unclassified-1	1119,812,1127,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00703_0.ptif/full/2000,/0/default.jpg
+704	p0704-L01	12	患	右上	○	未定		p0704-L01-c0012-right-upper-unclassified-1	849,811,857,821	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00704_0.ptif/full/2000,/0/default.jpg
+705	p0705-L01	12	補	右上	•	未定		p0705-L01-c0012-right-upper-unclassified-1	851,809,858,815	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00705_0.ptif/full/2000,/0/default.jpg
+705	p0705-R09	6	三	左上	○	未定		p0705-R09-c0006-left-upper-unclassified-1	1120,813,1128,822	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00705_0.ptif/full/2000,/0/default.jpg
+706	p0706-L01	12	散	右上	○	未定		p0706-L01-c0012-right-upper-unclassified-1	848,809,856,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00706_0.ptif/full/2000,/0/default.jpg
+706	p0706-L05	18	有	右下	丨	未定		p0706-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00706_0.ptif/full/2000,/0/default.jpg
+706	p0706-R09	12	泉	左上	○	未定		p0706-R09-c0012-left-upper-unclassified-1	1122,811,1129,820	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00706_0.ptif/full/2000,/0/default.jpg
+707	p0707-L06	18	濕	右下	丨	未定		p0707-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00707_0.ptif/full/2000,/0/default.jpg
+707	p0707-R09	12	虚	左上	•	未定		p0707-R09-c0012-left-upper-unclassified-1	1148,808,1154,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00707_0.ptif/full/2000,/0/default.jpg
+708	p0708-R09	12	其	左上	•	未定		p0708-R09-c0012-left-upper-unclassified-1	1147,809,1154,817	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F12%2FRB00000903_00708_0.ptif/full/2000,/0/default.jpg
+714	p0714-R05	18	古	右下	丨	未定		p0714-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00714_0.ptif/full/2000,/0/default.jpg
+715	p0715-L05	18	夏	右下	丨	未定		p0715-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00715_0.ptif/full/2000,/0/default.jpg
+716	p0716-L09	13	甚	左上	•	未定		p0716-L09-c0013-left-upper-unclassified-1	291,904,298,911	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00716_0.ptif/full/2000,/0/default.jpg
+718	p0718-L06	13	則	右上	•	未定		p0718-L06-c0013-right-upper-unclassified-1	531,887,537,893	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00718_0.ptif/full/2000,/0/default.jpg
+719	p0719-R03	18	能	右下	丨	未定		p0719-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00719_0.ptif/full/2000,/0/default.jpg
+719	p0719-R05	18	而	右下	丨	未定		p0719-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00719_0.ptif/full/2000,/0/default.jpg
+720	p0720-L07	18	病	右下	丨	未定		p0720-L07-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00720_0.ptif/full/2000,/0/default.jpg
+720	p0720-R04	18	炎	右下	丨	未定		p0720-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00720_0.ptif/full/2000,/0/default.jpg
+721	p0721-L09	18	三	右下	丨	未定		p0721-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00721_0.ptif/full/2000,/0/default.jpg
+723	p0723-R06	18	暗	右下	丨	未定		p0723-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00723_0.ptif/full/2000,/0/default.jpg
+724	p0724-L06	18	元	右下	丨	未定		p0724-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00724_0.ptif/full/2000,/0/default.jpg
+725	p0725-L03	18	由	右下	丨	未定		p0725-L03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00725_0.ptif/full/2000,/0/default.jpg
+725	p0725-L04	18	丹	右下	丨	未定		p0725-L04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00725_0.ptif/full/2000,/0/default.jpg
+726	p0726-L09	18	暗	右下	丨	未定		p0726-L09-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00726_0.ptif/full/2000,/0/default.jpg
+726	p0726-R06	18	黃	右下	丨	未定		p0726-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00726_0.ptif/full/2000,/0/default.jpg
+727	p0727-R03	18	小	右下	丨	未定		p0727-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00727_0.ptif/full/2000,/0/default.jpg
+728	p0728-L02	18	沈	右下	丨	未定		p0728-L02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00728_0.ptif/full/2000,/0/default.jpg
+728	p0728-R02	18	肺	右下	丨	未定		p0728-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00728_0.ptif/full/2000,/0/default.jpg
+728	p0728-R05	18	曰	右下	丨	未定		p0728-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00728_0.ptif/full/2000,/0/default.jpg
+729	p0729-L03	1	八	左上	•	未定		p0729-L03-c0001-left-upper-unclassified-1	692,347,701,357	https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00729_0.ptif/full/2000,/0/default.jpg
+729	p0729-R01	18	輸	右下	丨	未定		p0729-R01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00729_0.ptif/full/2000,/0/default.jpg
+729	p0729-R03	18	脾	右下	丨	未定		p0729-R03-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00729_0.ptif/full/2000,/0/default.jpg
+729	p0729-R06	18	性	右下	丨	未定		p0729-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00729_0.ptif/full/2000,/0/default.jpg
+730	p0730-R02	18	茯	右下	丨	未定		p0730-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00730_0.ptif/full/2000,/0/default.jpg
+731	p0731-L06	18	枯	右下	丨	未定		p0731-L06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00731_0.ptif/full/2000,/0/default.jpg
+731	p0731-R04	18	水	右下	丨	未定		p0731-R04-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00731_0.ptif/full/2000,/0/default.jpg
+731	p0731-R08	18	水	右下	丨	未定		p0731-R08-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00731_0.ptif/full/2000,/0/default.jpg
+734	p0734-R02	18	衰	右下	丨	未定		p0734-R02-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00734_0.ptif/full/2000,/0/default.jpg
+734	p0734-R06	18	閟	右下	丨	未定		p0734-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00734_0.ptif/full/2000,/0/default.jpg
+735	p0735-R05	18	脾	右下	丨	未定		p0735-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00735_0.ptif/full/2000,/0/default.jpg
+735	p0735-R06	18	茯	右下	丨	未定		p0735-R06-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00735_0.ptif/full/2000,/0/default.jpg
+749	p0749-R05	18	山	右下	丨	未定		p0749-R05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00749_0.ptif/full/2000,/0/default.jpg
+757	p0757-L01	18	鐵	右下	丨	未定		p0757-L01-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00757_0.ptif/full/2000,/0/default.jpg
+758	p0758-L05	18	鐵	右下	丨	未定		p0758-L05-c0018-right-lower-unclassified-1		https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000903%2F13%2FRB00000903_00758_0.ptif/full/2000,/0/default.jpg

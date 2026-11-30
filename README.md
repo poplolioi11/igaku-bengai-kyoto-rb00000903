@@ -1,40 +1,30 @@
-# 《醫學辨害》（1681）前九冊轉錄與訓點資料
+# 《醫學辨害》（1681）全本轉錄與訓點資料
 
-《醫學辨害》（*Igaku bengai*）是宇治田友春（雲菴）撰寫的江戶前期漢文醫書，刊於延寶九年（1681）。書中從經書、醫理及病證等題展開論辨。原刊所附假名、返點和縱點保留了日本讀者訓讀漢文的線索，可供日本醫學史、漢文閱讀史與書籍史研究。底本為京都大學附屬圖書館富士川文庫藏《医学弁害 12巻序目1巻》，請求記號イ/83，館藏號 RB00000903。 [館方書目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903) · [IIIF 影像索引](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
+《醫學辨害》（*Igaku bengai*）是宇治田友春（雲菴）撰寫的江戶前期漢文醫書，刊於延寶九年（1681）。書中論辨醫經、醫理與病證。原刊的假名、返點和其他記號為日本醫學史、漢文閱讀史與書籍史的研究材料。底本為京都大學附屬圖書館富士川文庫《医学弁害 12巻序目1巻》，請求記號イ/83，館藏號 RB00000903。 [館方書目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903) · [IIIF 影像索引](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
 
-v0.2.0 收錄原書前九冊，即序目與卷一至卷八，對應館方第 1–548 幅。這次由 v0.1.0 的第 1–293 幅擴充，並補充既有幅次的旁訓及副文本。收錄 8,946 個文字單元、179,463 筆字位註記和 308 組雙行小注。原圖與覆核範圍可依圖幅和欄號查對。 [v0.1.0 發行版](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/tag/v0.1.0)
+v0.3.0 收錄序目及卷一至卷十二，共十三冊，對應館方第 1–766 幅。由前版第 1–548 幅擴及全書，收錄 12,621 個文字單元、273,943 筆字位註記與 308 組雙行小注。 [前版 v0.2.0](https://doi.org/10.5281/zenodo.24687165)
 
 ## 下載與閱讀
 
 | 檔案 | 用途 |
 |---|---|
-| [`igaku-bengai-v0.2.0-reading.txt`](data/igaku-bengai-v0.2.0-reading.txt) | 正文讀本，依原直欄順序排成可連讀的 UTF-8 文字。正文跨欄、跨幅連讀，分段並補入暫定現代標點。正文原有假名和缺字照錄，附訓與印記另存。 |
-| [`igaku-bengai-v0.2.0.txt`](data/igaku-bengai-v0.2.0.txt) | 逐幅定位版，保留欄號、字位、左右方位及另錄小注與副文本。 |
-| [`igaku-bengai-v0.2.0.json`](data/igaku-bengai-v0.2.0.json) | 結構化原文、字位、原圖連結、來源座標與覆核狀態。 |
-| [`igaku-bengai-v0.2.0.tei.xml`](data/igaku-bengai-v0.2.0.tei.xml) | TEI XML，提供正文、字旁假名、返點、跨字縱點和副文本的機讀對照。 |
-| [`igaku-bengai-v0.2.0-coverage.tsv`](data/igaku-bengai-v0.2.0-coverage.tsv) | 逐幅索引，列來源畫布、收錄層次、未辨字位和適用限制。 |
-| [原圖記號核對表](data/igaku-bengai-v0.2.0-source-marks.tsv) | 依圖幅、欄號、字位回查形狀與功能未定的記號。 |
-| [讀本字位索引](data/igaku-bengai-v0.2.0-reading-ranges.tsv) | 讀本句逗與分段的新增位置、來源欄及字元範圍。 |
-| [SHA256SUMS](SHA256SUMS) | 核對固定發行版的檔案及 SHA-256。 |
+| [標點正文讀本](data/igaku-bengai-v0.3.0-reading.txt) | 依刊本欄序連讀的 UTF-8 正文及整理者補入的暫定現代標點。正文原有假名與未辨字位保留。 |
+| [逐幅定位 TXT](data/igaku-bengai-v0.3.0.txt) | 依幅、欄、字位查找正文、假名、訓點和副文本。 |
+| [逐幅覆蓋表](data/igaku-bengai-v0.3.0-coverage.tsv) | 館方圖幅、文字及註記數量、疑讀和各層的實際記錄狀態。 |
+| [讀本字位索引](data/igaku-bengai-v0.3.0-reading-ranges.tsv) | 讀本字元範圍、來源欄、標點及分段的補入位置。 |
+| [原圖記號核對表](data/igaku-bengai-v0.3.0-source-marks.tsv) | 逐處加錄的來源記號及其定位，合計 1048 筆。 |
+| [完整資料 ZIP](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/download/v0.3.0/igaku-bengai-kyoto-rb00000903-v0.3.0.zip) | 收錄全本 JSON、TEI XML、上述文字及索引和 ZIP 內的 SHA-256 清單。 [本版 Zenodo](https://doi.org/10.5281/zenodo.24699716) |
 
-原圖上的訓點與其他記號依所見形狀及位置分層保存，疑讀和功能未定的符號也保留定位。針對疑似句讀的 17 處原圖記號補錄形狀與位置。部分小圓點落在「肢體」「惡心」等詞內。這批記號功能暫列未定，見 `data/igaku-bengai-v0.2.0-source-marks.tsv`。 整理者在讀本加入的分段、句逗與引號由讀本說明標識，其字位與依據見 `data/igaku-bengai-v0.2.0-reading-ranges.tsv`。查對原字或研究標記時，可由 JSON 或 TEI 的館方畫布連結回到影像。 [館方影像索引](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
+第 4–8 幅、第 489–490 幅的部分段落逐句編輯，其餘依固定文字規則試加現代標點。 建議在純文字編輯器開啟自動換行，長段可隨視窗寬度閱讀，跨幅連讀也能保留。以 `p0550-L07` 為例，原圖記號表的 `unit` 與讀本字位索引的 `unit_id` 共用此欄號。 [定位方式](METHODS.md)
 
-可另讀 [訓點編碼](KUNTEN.md)、[Notes](NOTES.md) 與 [Methods](METHODS.md)。
+資料經 AI 輔助轉錄及原圖覆核，仍有 11 處正文未辨字位。人類抽核涵蓋第 214 幅左半第 7 欄，共一欄。原刊正文屬公有領域。以館方連結查閱影像，影像使用依京都大學再利用條款。原創編碼及說明在適用權利範圍內採 CC BY 4.0。 [權利說明](RIGHTS.md) · [訓點編碼](KUNTEN.md) · [Notes](NOTES.md) · [Methods](METHODS.md) · [意見回報](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/issues)
 
-## 覆核、權利與引用
-
-資料含 AI 輔助轉錄及按原圖覆核。仍有 6 處正文未辨字位。人工檢視的實際範圍為 第 214 幅左半第 7 欄，共一欄。讀字與版面有疑義時，可循幅號和欄號定位，在 GitHub Issues 提供來源與訂正依據。 [意見回報](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/issues)
-
-1681 年原刊原文屬公有領域。館方影像由京都大學提供，使用條件依館方再利用說明。整理者原創編碼及說明在適用著作權與資料庫權利的範圍內採 CC BY 4.0。 [京都大學再利用條款](https://rmda.kulib.kyoto-u.ac.jp/reuse) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-引用時請列版本、DOI、館藏號 RB00000903 及所用圖幅。曲宸宇（Chu, Chen-Yu）整理。《醫學辨害》（1681）前九冊轉錄與訓點資料，v0.2.0。 [本版 DOI](https://doi.org/10.5281/zenodo.24687165) · [全版本 DOI](https://doi.org/10.5281/zenodo.24652828) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [本版 GitHub 發行](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/tag/v0.2.0)
+引用時請列曲宸宇（Chu, Chen-Yu）、資料集版本、版本 DOI、館藏號 RB00000903 及使用的圖幅或欄位。 [本版 DOI](https://doi.org/10.5281/zenodo.24699716) · [全版本 DOI](https://doi.org/10.5281/zenodo.24652828)
 
 ## English
 
-*Igaku bengai* is a work on medicine in Literary Chinese, written by Ujita Tomoharu (Un’an) and printed in early Edo Japan in 1681. Its discussions draw on the classics and address medical concepts and historical descriptions of illness. The printed kana and reading signs make this edition useful for the study of Japanese medical history, kanbun reading practices, and book history. The source is Main Library, Kyoto University, Fujikawa Collection, shelfmark イ/83, item RB00000903. [Library catalogue](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903) · [IIIF manifest](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000903/manifest.json)
+*Igaku bengai*, by Ujita Tomoharu (Un’an), is an early Edo work on medicine in Literary Chinese, printed in 1681. The printed kana and reading signs support research on Japanese medical history, kanbun reading, and book history. Version 0.3.0 covers all thirteen physical volumes, comprising the preface and contents and volumes 1–12, across source canvases 1–766. The source is held by Main Library, Kyoto University, Fujikawa Collection, item RB00000903, shelfmark イ/83. [Library catalogue](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000903)
 
-Version 0.2.0 covers the first nine physical volumes, including the preface and contents volume and volumes 1–8, corresponding to source canvases 1–548. It extends the coverage of version 0.1.0, which ended at canvas 293. This version contains 8,946 text units, 179,463 character-anchored annotations, and 308 groups of small-print parallel notes. The JSON, TEI XML, annotated TXT and coverage table identify the source by canvas and column. The UTF-8 reading file follows the printed column sequence. The reading edition joins continuous prose across canvases and adds tentative editorial punctuation and paragraph breaks. Inline kana remain in the reading text. Interlinear marks and seals are separate. [Version 0.1.0](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/tag/v0.1.0)
+The text files and tables are linked above. The ZIP contains the complete JSON and TEI XML alongside the UTF-8 reading text, canvas-aligned transcription, indexes, and checksum manifest. The dataset reflects AI-assisted transcription and comparison with the source images. 11 base-text positions remain unresolved. Human checking covered one column on canvas 214. Cite the editor, version DOI, source identifier, and relevant canvas and column. [Complete ZIP](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/releases/download/v0.3.0/igaku-bengai-kyoto-rb00000903-v0.3.0.zip) · [Version DOI](https://doi.org/10.5281/zenodo.24699716)
 
-Source signs are described by observed shape and position, including signs whose function remains uncertain. Shape and position were documented for 17 source traces considered as possible punctuation. Some dots occur within words. Their function remains uncertain. See `data/igaku-bengai-v0.2.0-source-marks.tsv`. Editorial punctuation and paragraph breaks in the reading file are identified in its documentation; positions and evidence are provided in `data/igaku-bengai-v0.2.0-reading-ranges.tsv`. The data reflect AI-assisted transcription and image-based review. 6 base-text positions remain unresolved. Human checking covered one column, canvas 214, left half, column 7. [Issue tracker](https://github.com/poplolioi11/igaku-bengai-kyoto-rb00000903/issues)
-
-The 1681 source text is in the public domain. Kyoto University supplies the linked images under its reuse terms. Original encoding and documentation are licensed under CC BY 4.0 where applicable. Cite the dataset version, DOI, item RB00000903 and the canvases used. [Library reuse terms](https://rmda.kulib.kyoto-u.ac.jp/reuse) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Version DOI](https://doi.org/10.5281/zenodo.24687165) · [Concept DOI](https://doi.org/10.5281/zenodo.24652828)
+Selected passages on canvases 4–8 and 489–490 were punctuated sentence by sentence. Other passages use tentative rule-based punctuation. Enable soft wrap in a plain-text editor to read long paragraphs at the width of your window and follow sentences across canvases. The source-mark table uses `unit` and the reading index uses `unit_id` for the same column identifier, such as `p0550-L07`. [Location example](METHODS.md)
